@@ -1,0 +1,1744 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Jose Rizal — National Hero of the Philippines | Life, Works & Legacy</title>
+    
+    <!-- Fonts and Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.5.0/remixicon.min.css">
+    
+    <!-- Custom CSS Variables - HISTORICAL THEME -->
+    <style>
+        :root {
+            --font-heading: "Playfair Display", serif;
+            --font-body: "Crimson Text", serif;
+            --font-label: "Inter", sans-serif;
+            
+            /* Backgrounds: Parchment / Aged Paper */
+            --background-50: .98 .01 80;
+            --background-100: .95 .02 80;
+            --background-200: .90 .03 80;
+            --background-300: .85 .04 80;
+            --background-400: .75 .05 80;
+            --background-500: .65 .06 80;
+            --background-600: .55 .06 80;
+            --background-700: .45 .05 80;
+            --background-800: .35 .04 80;
+            --background-900: .25 .03 80;
+            --background-950: .18 .02 80;
+            
+            /* Primary: Deep Crimson / Ilustrado Red */
+            --primary-50: .96 .02 25;
+            --primary-100: .90 .04 25;
+            --primary-200: .80 .08 25;
+            --primary-300: .70 .12 25;
+            --primary-400: .60 .16 25;
+            --primary-500: .50 .18 25;
+            --primary-600: .42 .16 25;
+            --primary-700: .35 .14 25;
+            --primary-800: .28 .12 25;
+            --primary-900: .22 .10 25;
+            --primary-950: .15 .08 25;
+            
+            /* Accent: Vintage Gold / Brass */
+            --accent-50: .97 .02 70;
+            --accent-100: .92 .04 70;
+            --accent-200: .85 .08 70;
+            --accent-300: .78 .12 70;
+            --accent-400: .72 .16 70;
+            --accent-500: .65 .18 70;
+            --accent-600: .55 .15 70;
+            --accent-700: .45 .12 70;
+            --accent-800: .35 .09 70;
+            --accent-900: .25 .06 70;
+            --accent-950: .18 .04 70;
+            
+            /* Secondary: Espresso / Dark Sepia */
+            --secondary-50: .96 .01 50;
+            --secondary-100: .90 .02 50;
+            --secondary-200: .82 .03 50;
+            --secondary-300: .72 .04 50;
+            --secondary-400: .62 .05 50;
+            --secondary-500: .52 .06 50;
+            --secondary-600: .42 .06 50;
+            --secondary-700: .32 .05 50;
+            --secondary-800: .24 .04 50;
+            --secondary-900: .18 .03 50;
+            --secondary-950: .12 .02 50;
+            
+            /* Foreground: Antique Ink / Charcoal Brown */
+            --foreground-50: .98 .01 60;
+            --foreground-100: .90 .01 60;
+            --foreground-200: .80 .01 60;
+            --foreground-300: .70 .02 60;
+            --foreground-400: .60 .02 60;
+            --foreground-500: .50 .02 60;
+            --foreground-600: .40 .03 60;
+            --foreground-700: .30 .03 60;
+            --foreground-800: .22 .03 60;
+            --foreground-900: .16 .03 60;
+            --foreground-950: .12 .02 60;
+        }
+
+        body {
+            font-family: var(--font-body);
+        }
+
+        ::selection {
+            background-color: oklch(var(--accent-500) / .3);
+            color: oklch(var(--foreground-950));
+        }
+
+        /* SPA Page Transition */
+        .page-section { 
+            display: none; 
+            animation: fadeIn 0.4s ease-in-out; 
+        }
+        .page-section.active { 
+            display: block; 
+        }
+        @keyframes fadeIn { 
+            from { opacity: 0; transform: translateY(10px); } 
+            to { opacity: 1; transform: translateY(0); } 
+        }
+
+        /* Utility to hide scrollbar for nav but allow scrolling */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+
+    <!-- Tailwind Config -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        heading: ['"Playfair Display"', 'serif'],
+                        body: ['"Crimson Text"', 'serif'],
+                        label: ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        background: { 50: 'oklch(var(--background-50))', 100: 'oklch(var(--background-100))', 200: 'oklch(var(--background-200))', 300: 'oklch(var(--background-300))', 400: 'oklch(var(--background-400))', 500: 'oklch(var(--background-500))', 600: 'oklch(var(--background-600))', 700: 'oklch(var(--background-700))', 800: 'oklch(var(--background-800))', 900: 'oklch(var(--background-900))', 950: 'oklch(var(--background-950))' },
+                        primary: { 50: 'oklch(var(--primary-50))', 100: 'oklch(var(--primary-100))', 200: 'oklch(var(--primary-200))', 300: 'oklch(var(--primary-300))', 400: 'oklch(var(--primary-400))', 500: 'oklch(var(--primary-500))', 600: 'oklch(var(--primary-600))', 700: 'oklch(var(--primary-700))', 800: 'oklch(var(--primary-800))', 900: 'oklch(var(--primary-900))', 950: 'oklch(var(--primary-950))' },
+                        accent: { 50: 'oklch(var(--accent-50))', 100: 'oklch(var(--accent-100))', 200: 'oklch(var(--accent-200))', 300: 'oklch(var(--accent-300))', 400: 'oklch(var(--accent-400))', 500: 'oklch(var(--accent-500))', 600: 'oklch(var(--accent-600))', 700: 'oklch(var(--accent-700))', 800: 'oklch(var(--accent-800))', 900: 'oklch(var(--accent-900))', 950: 'oklch(var(--accent-950))' },
+                        secondary: { 800: 'oklch(var(--secondary-800))', 900: 'oklch(var(--secondary-900))' },
+                        foreground: { 50: 'oklch(var(--foreground-50))', 100: 'oklch(var(--foreground-100))', 200: 'oklch(var(--foreground-200))', 300: 'oklch(var(--foreground-300))', 400: 'oklch(var(--foreground-400))', 500: 'oklch(var(--foreground-500))', 600: 'oklch(var(--foreground-600))', 700: 'oklch(var(--foreground-700))', 800: 'oklch(var(--foreground-800))', 900: 'oklch(var(--foreground-900))', 950: 'oklch(var(--foreground-950))' }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background-50">
+    <div id="root">
+        <!-- Navigation -->
+        <nav id="main-nav" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-transparent border-b border-transparent">
+            <div class="w-full px-4 md:px-8">
+                <div class="flex items-center justify-between min-h-[4rem] md:min-h-[4.5rem] py-2">
+                    <!-- Brand -->
+                    <a class="flex items-center gap-3 group whitespace-nowrap mr-6" href="#" onclick="navigate('home')">
+                        <div class="w-9 h-9 md:w-10 md:h-10 flex items-center justify-center rounded-full bg-primary-600 shadow-md border border-primary-500/30">
+                            <i class="ri-shield-star-line text-background-50 text-lg"></i>
+                        </div>
+                        <span id="logo-text" class="font-heading text-lg md:text-xl font-bold text-white transition-colors">Dr. Jose Rizal</span>
+                    </a>
+                    
+                    <!-- Desktop Nav Links -->
+                    <div class="hidden lg:flex items-center justify-end gap-1 overflow-x-auto no-scrollbar whitespace-nowrap flex-grow pr-2">
+                        <button onclick="navigate('home')" data-target="home" class="nav-btn active-link px-3 py-2 text-sm font-label font-medium rounded-md transition-all">Home</button>
+                        <button onclick="navigate('footsteps')" data-target="footsteps" class="nav-btn px-3 py-2 text-sm font-label font-medium rounded-md transition-all">Footsteps</button>
+                        <button onclick="navigate('ideals')" data-target="ideals" class="nav-btn px-3 py-2 text-sm font-label font-medium rounded-md transition-all">Ideals</button>
+                        <button onclick="navigate('relevance')" data-target="relevance" class="nav-btn px-3 py-2 text-sm font-label font-medium rounded-md transition-all">Relevance</button>
+                        <button onclick="navigate('impact')" data-target="impact" class="nav-btn px-3 py-2 text-sm font-label font-medium rounded-md transition-all">Legacy</button>
+                        <span class="nav-divider w-px h-4 bg-white/20 mx-1 transition-colors"></span>
+                        <button onclick="navigate('writings')" data-target="writings" class="nav-btn px-3 py-2 text-sm font-label font-medium rounded-md transition-all">Writings</button>
+                        <button onclick="navigate('interact')" data-target="interact" class="nav-btn px-3 py-2 text-sm font-label font-medium rounded-md transition-all">Interact</button>
+                        <button onclick="navigate('quiz')" data-target="quiz" class="nav-btn px-3 py-2 text-sm font-label font-medium rounded-md transition-all">Quiz</button>
+                        <button onclick="navigate('resources')" data-target="resources" class="nav-btn px-3 py-2 text-sm font-label font-medium rounded-md transition-all">Resources</button>
+                        <button onclick="navigate('comments')" data-target="comments" class="nav-btn px-3 py-2 text-sm font-label font-medium rounded-md transition-all">Comments</button>
+                        <button onclick="navigate('references')" data-target="references" class="nav-btn px-3 py-2 text-sm font-label font-medium rounded-md transition-all">References</button>
+                    </div>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-button" class="lg:hidden w-10 h-10 flex items-center justify-center rounded-md transition-colors cursor-pointer text-white hover:bg-white/20" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                        <i class="text-xl transition-transform duration-200 ri-menu-line" id="mobile-menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Nav Dropdown -->
+            <div id="mobile-menu" class="lg:hidden overflow-hidden transition-all duration-300 max-h-0 bg-background-50 shadow-lg border-b border-background-200">
+                <div class="border-t border-background-200/60 px-4 py-3 flex flex-col gap-1 overflow-y-auto max-h-[70vh]">
+                    <button onclick="navigate('home'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm font-label font-medium rounded-lg text-foreground-800 hover:text-primary-700 hover:bg-background-100">Home</button>
+                    <button onclick="navigate('footsteps'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm font-label font-medium rounded-lg text-foreground-800 hover:text-primary-700 hover:bg-background-100">Footsteps</button>
+                    <button onclick="navigate('ideals'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm font-label font-medium rounded-lg text-foreground-800 hover:text-primary-700 hover:bg-background-100">Ideals</button>
+                    <button onclick="navigate('relevance'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm font-label font-medium rounded-lg text-foreground-800 hover:text-primary-700 hover:bg-background-100">Relevance</button>
+                    <button onclick="navigate('impact'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm font-label font-medium rounded-lg text-foreground-800 hover:text-primary-700 hover:bg-background-100">Legacy</button>
+                    <div class="h-px bg-background-200 my-1 mx-2"></div>
+                    <button onclick="navigate('writings'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm font-label font-medium rounded-lg text-foreground-800 hover:text-primary-700 hover:bg-background-100">Writings</button>
+                    <button onclick="navigate('interact'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm font-label font-medium rounded-lg text-foreground-800 hover:text-primary-700 hover:bg-background-100">Interact</button>
+                    <button onclick="navigate('quiz'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm font-label font-medium rounded-lg text-foreground-800 hover:text-primary-700 hover:bg-background-100">Quiz</button>
+                    <button onclick="navigate('resources'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm font-label font-medium rounded-lg text-foreground-800 hover:text-primary-700 hover:bg-background-100">Resources</button>
+                    <button onclick="navigate('comments'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm font-label font-medium rounded-lg text-foreground-800 hover:text-primary-700 hover:bg-background-100">Comments</button>
+                    <button onclick="navigate('references'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm font-label font-medium rounded-lg text-foreground-800 hover:text-primary-700 hover:bg-background-100">References</button>
+                </div>
+            </div>
+        </nav>
+
+        <main class="min-h-screen">
+            <!-- ================= SECTION: HOME PAGE CONTENT ================= -->
+            <div id="home" class="page-section active">
+                <header class="relative w-full h-[620px] md:h-[700px] flex items-center justify-center overflow-hidden bg-background-950">
+                    <div class="absolute inset-0 bg-background-950" aria-hidden="true"></div>
+                    <div
+                        class="absolute inset-0 bg-cover bg-center bg-no-repeat grayscale opacity-60 mix-blend-luminosity"
+                        style="background-image: linear-gradient(rgba(10, 10, 10, 0.25), rgba(10, 10, 10, 0.45)), url('rizal-painting.jpg');"
+                        aria-hidden="true"
+                    ></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-background-950 via-background-900/60 to-background-950/40"></div>
+                    <div class="absolute bottom-4 right-4 md:right-8 z-20">
+                        <p class="text-xs font-label text-background-200 bg-background-950/70 px-3 py-1.5 rounded backdrop-blur-sm shadow-sm border border-background-800/50">Image Owner: Carlos "Botong" Francisco</p>
+                    </div>
+
+                    <div class="relative z-10 w-full px-4 md:px-8 text-center pt-16">
+                        <div class="max-w-4xl mx-auto">
+                            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent-500/20 backdrop-blur-md border border-accent-400/40 mb-6 shadow-sm">
+                                <span class="w-2 h-2 rounded-full bg-accent-400 shadow-[0_0_8px_rgba(255,215,0,0.6)]"></span>
+                                <span class="text-accent-200 text-xs md:text-sm font-label font-bold tracking-wide uppercase">1861 – 1896</span>
+                            </div>
+                            <h1 class="font-heading text-4xl md:text-6xl lg:text-7xl font-bold text-background-50 leading-tight mb-5 drop-shadow-md">Dr. José Rizal</h1>
+                            <p class="text-lg md:text-xl text-accent-100 font-body italic mb-3">National Hero of the Philippines</p>
+                            <p class="text-sm md:text-base text-background-200 font-label max-w-2xl mx-auto font-medium">Polymath • Writer • Ophthalmologist • Patriot • Martyr</p>
+                            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+                                <button onclick="navigate('footsteps')" class="px-7 py-3 bg-primary-600 text-background-50 font-label font-bold text-sm rounded-full hover:bg-primary-700 transition-all duration-300 shadow-lg border border-primary-500 hover:shadow-primary-600/20">Explore His Journey</button>
+                                <button onclick="navigate('ideals')" class="px-7 py-3 bg-background-50/10 backdrop-blur-md text-background-50 font-label font-bold text-sm rounded-full border border-background-50/20 hover:bg-background-50/20 transition-all duration-300">Discover His Ideals</button>
+                            </div>
+                        </div>
+                    </div>
+                </header>
+
+                <section class="py-16 md:py-24 px-4 md:px-8 bg-background-50 relative">
+                    <div class="absolute inset-0 opacity-[0.03] pointer-events-none" style="background-image: url('data:image/svg+xml,%3Csvg width=\'100\' height=\'100\' viewBox=\'0 0 100 100\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'noise\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.8\' numOctaves=\'4\' stitchTiles=\'stitch\'/%3E%3C/filter%3E%3Crect width=\'100\' height=\'100\' filter=\'url(%23noise)\'/%3E%3C/svg%3E');"></div>
+                    <div class="max-w-5xl mx-auto relative z-10">
+                        <div class="text-center mb-12">
+                            <span class="inline-block px-4 py-1.5 rounded-full bg-accent-100 border border-accent-200 text-accent-800 text-xs font-label font-bold tracking-wider uppercase mb-4 shadow-sm">Introduction</span>
+                            <h2 class="font-heading text-3xl md:text-4xl font-bold text-foreground-950 mb-4">Introduction to Dr. Jose Rizal</h2>
+                            <div class="w-16 h-1 bg-primary-600 mx-auto rounded-full"></div>
+                        </div>
+                        <div class="grid grid-cols-1 lg:grid-cols-5 gap-10 items-center">
+                            <div class="lg:col-span-2 relative">
+                                <div class="absolute inset-0 bg-accent-200 transform translate-x-3 translate-y-3 rounded-xl"></div>
+                                <img src="Jose_Rizal_full.jpg.webp" alt="Portrait of Dr. Jose Rizal" class="relative w-full h-auto rounded-xl shadow-md object-cover border-2 border-background-100 grayscale sepia-[0.3]">
+                            </div>
+                            <div class="lg:col-span-3">
+                                <p class="text-foreground-800 font-body text-base md:text-lg leading-relaxed mb-6 text-justify md:text-left">
+                                    <strong class="font-heading text-xl text-primary-700">José Protacio Mercado Rizal Alonso y Realonda</strong> also known as Dr. Jose Rizal is considered as the national hero of the Philippines—best known as the “Father of the Philippines”. He was a brilliant polymath who was born in Calamba, Laguna on June 19, 1861.
+                                </p>
+                                <p class="text-foreground-800 font-body text-base md:text-lg leading-relaxed mb-6 text-justify md:text-left">
+                                    Dr. Jose Rizal was a licensed ophthalmologist, scientist, artist, and a gifted linguist who spoke ten languages fluently and was able to converse in another twelve languages by the time he was thirty. Beyond his unwavering academic and professional achievements, Rizal's true legacy lies in his profound love for his motherland and his ultimate sacrifice for its freedom.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="py-16 md:py-24 px-4 md:px-8 bg-background-100 border-y border-background-200 relative shadow-inner">
+                    <div class="max-w-6xl mx-auto relative z-10">
+                        <div class="text-center mb-14">
+                            <span class="inline-block px-4 py-1.5 rounded-full bg-primary-100 border border-primary-200 text-primary-800 text-xs font-label font-bold tracking-wider uppercase mb-4 shadow-sm">His Contributions</span>
+                            <h2 class="font-heading text-3xl md:text-4xl font-bold text-foreground-950 mb-4">His Key Roles in Philippine History</h2>
+                            <div class="w-16 h-1 bg-accent-500 mx-auto rounded-full"></div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+                            <div class="bg-background-50 p-6 md:p-8 rounded-xl shadow-sm border border-background-200 border-t-4 border-t-primary-600 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                                <h3 class="font-heading text-xl font-bold text-foreground-900 mb-4 flex items-center"><i class="ri-flag-fill text-primary-600 mr-3 text-2xl drop-shadow-sm"></i> As a Nationalist</h3>
+                                <p class="text-foreground-700 font-body leading-relaxed text-sm md:text-base">Dr. Jose Rizal did not fight with swords and bullets, but with wisdom and knowledge. He envisioned a united Filipino national identity at a time when the archipelago was abused with power by Spanish colonial rule.</p>
+                            </div>
+                            <div class="bg-background-50 p-6 md:p-8 rounded-xl shadow-sm border border-background-200 border-t-4 border-t-primary-600 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                                <h3 class="font-heading text-xl font-bold text-foreground-900 mb-4 flex items-center"><i class="ri-quill-pen-fill text-primary-600 mr-3 text-2xl drop-shadow-sm"></i> As a Writer</h3>
+                                <p class="text-foreground-700 font-body leading-relaxed text-sm md:text-base">Utilizing the power of writing and <em>pluma</em>, Dr. Jose Rizal exposed the corruption, injustices, and cruelties of the Spanish colonial government and the Catholic friars.</p>
+                            </div>
+                            <div class="bg-background-50 p-6 md:p-8 rounded-xl shadow-sm border border-background-200 border-t-4 border-t-primary-600 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                                <h3 class="font-heading text-xl font-bold text-foreground-900 mb-4 flex items-center"><i class="ri-scales-3-line text-primary-600 mr-3 text-2xl drop-shadow-sm"></i> As an Advocate</h3>
+                                <p class="text-foreground-700 font-body leading-relaxed text-sm md:text-base">As a leading figure for the Propaganda movement, Dr. Jose Rizal advocated for peaceful institutional changes rather than a violent revolution.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="py-16 md:py-24 px-4 md:px-8 bg-background-50">
+                    <div class="max-w-5xl mx-auto">
+                        <div class="text-center mb-12">
+                            <span class="inline-block px-4 py-1.5 rounded-full bg-accent-100 border border-accent-200 text-accent-800 text-xs font-label font-bold tracking-wider uppercase mb-4 shadow-sm">Historical Context</span>
+                            <h2 class="font-heading text-3xl md:text-4xl font-bold text-foreground-950 mb-4">His Standing Against Spanish Colonial Rule</h2>
+                            <div class="w-16 h-1 bg-primary-600 mx-auto rounded-full"></div>
+                        </div>
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+                            <div>
+                                <p class="text-foreground-800 font-body text-base md:text-lg leading-relaxed mb-8">
+                                    During the late 19th century, the Philippines grumbled under systemic oppression and racial discrimination. Dr. Jose Rizal used his platform in Europe and back home to advocate tirelessly for structural reforms.
+                                </p>
+                                <div class="bg-background-100 border-l-4 border-primary-600 p-6 md:p-8 rounded-r-xl shadow-sm relative overflow-hidden">
+                                    <i class="ri-quote-text text-5xl absolute -top-2 -left-2 text-background-200 opacity-50"></i>
+                                    <p class="text-foreground-800 font-body text-base md:text-lg leading-relaxed italic relative z-10">
+                                        On December 30, 1896, his life ended by a firing squad following a military trial. Though the Spanish government attempted to silence his voice, his sacrifice served as a definitive force that precipitated the Philippine revolution, thus, his soul was forever etched where he once shouted <strong class="text-primary-700 font-bold font-heading">“consummatum est”</strong>.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="relative">
+                                <div class="absolute inset-0 bg-primary-200 transform -translate-x-3 translate-y-3 rounded-xl"></div>
+                                <img src="52c3b2_9a0df7b58050430791cb47a126420c2amv2.jpg" alt="Spanish Colonial Rule Era" class="relative w-full h-auto rounded-xl shadow-md object-cover border-2 border-background-100 grayscale sepia-[0.4]">
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="py-16 md:py-24 px-4 md:px-8 bg-background-100 border-t border-background-200 mt-4 shadow-inner">
+                    <div class="max-w-6xl mx-auto">
+                        <div class="text-center mb-16">
+                            <h2 class="font-heading text-3xl md:text-4xl font-bold text-foreground-950 mb-4">Explore More About His Legacy</h2>
+                            <p class="text-foreground-700 font-body text-base max-w-xl mx-auto">Navigate through the categorized pages below to dive deeper into his works.</p>
+                        </div>
+
+                        <!-- CATEGORY 1: The Journey & Perspectives -->
+                        <div class="mb-14">
+                            <h3 class="font-heading text-2xl font-bold text-foreground-900 mb-6 border-b border-background-300 pb-2"><i class="ri-compasses-2-line text-primary-700 mr-2"></i> The Journey & Perspectives</h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 md:gap-6">
+                                <div onclick="navigate('footsteps')" class="group bg-background-50 rounded-xl p-6 border border-background-200 hover:border-primary-500 hover:shadow-lg transition-all cursor-pointer flex flex-col items-center text-center">
+                                    <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-background-200 text-primary-700 mb-4 group-hover:bg-primary-600 group-hover:text-background-50 transition-all duration-300"><i class="ri-earth-fill text-xl"></i></div>
+                                    <h4 class="font-heading font-bold text-lg text-foreground-950 mb-1">Footsteps</h4>
+                                    <p class="text-foreground-600 font-body text-sm">Interactive map tracking his travels.</p>
+                                </div>
+                                <div onclick="navigate('ideals')" class="group bg-background-50 rounded-xl p-6 border border-background-200 hover:border-primary-500 hover:shadow-lg transition-all cursor-pointer flex flex-col items-center text-center">
+                                    <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-background-200 text-primary-700 mb-4 group-hover:bg-primary-600 group-hover:text-background-50 transition-all duration-300"><i class="ri-lightbulb-flash-fill text-xl"></i></div>
+                                    <h4 class="font-heading font-bold text-lg text-foreground-950 mb-1">Ideals</h4>
+                                    <p class="text-foreground-600 font-body text-sm">Social and political philosophies.</p>
+                                </div>
+                                <div onclick="navigate('relevance')" class="group bg-background-50 rounded-xl p-6 border border-background-200 hover:border-primary-500 hover:shadow-lg transition-all cursor-pointer flex flex-col items-center text-center">
+                                    <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-background-200 text-primary-700 mb-4 group-hover:bg-primary-600 group-hover:text-background-50 transition-all duration-300"><i class="ri-time-fill text-xl"></i></div>
+                                    <h4 class="font-heading font-bold text-lg text-foreground-950 mb-1">Relevance</h4>
+                                    <p class="text-foreground-600 font-body text-sm">Application to 21st-century society.</p>
+                                </div>
+                                <div onclick="navigate('impact')" class="group bg-background-50 rounded-xl p-6 border border-background-200 hover:border-primary-500 hover:shadow-lg transition-all cursor-pointer flex flex-col items-center text-center">
+                                    <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-background-200 text-primary-700 mb-4 group-hover:bg-primary-600 group-hover:text-background-50 transition-all duration-300"><i class="ri-ancient-gate-fill text-xl"></i></div>
+                                    <h4 class="font-heading font-bold text-lg text-foreground-950 mb-1">Impact & Legacy</h4>
+                                    <p class="text-foreground-600 font-body text-sm">Lasting global and national effects.</p>
+                                </div>
+                                <div onclick="navigate('writings')" class="group bg-background-50 rounded-xl p-6 border border-background-200 hover:border-primary-500 hover:shadow-lg transition-all cursor-pointer flex flex-col items-center text-center">
+                                    <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-background-200 text-primary-700 mb-4 group-hover:bg-primary-600 group-hover:text-background-50 transition-all duration-300"><i class="ri-book-open-fill text-xl"></i></div>
+                                    <h4 class="font-heading font-bold text-lg text-foreground-950 mb-1">Writings</h4>
+                                    <p class="text-foreground-600 font-body text-sm">Novels, essays, and letters.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CATEGORY 2: Engagement & Works -->
+                        <div class="mb-14">
+                            <h3 class="font-heading text-2xl font-bold text-foreground-900 mb-6 border-b border-background-300 pb-2"><i class="ri-quill-pen-line text-primary-700 mr-2"></i> Engagement & Works</h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 md:gap-6">
+                                <div onclick="navigate('interact')" class="group bg-background-50 rounded-xl p-6 border border-background-200 hover:border-accent-500 hover:shadow-lg transition-all cursor-pointer flex flex-col items-center text-center">
+                                    <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-background-200 text-accent-700 mb-4 group-hover:bg-accent-600 group-hover:text-background-50 transition-all duration-300"><i class="ri-robot-2-fill text-xl"></i></div>
+                                    <h4 class="font-heading font-bold text-lg text-foreground-950 mb-1">Interact</h4>
+                                    <p class="text-foreground-600 font-body text-sm">Simulations & Quotes.</p>
+                                </div>
+                                <div onclick="navigate('quiz')" class="group bg-background-50 rounded-xl p-6 border border-background-200 hover:border-accent-500 hover:shadow-lg transition-all cursor-pointer flex flex-col items-center text-center">
+                                    <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-background-200 text-accent-700 mb-4 group-hover:bg-accent-600 group-hover:text-background-50 transition-all duration-300"><i class="ri-question-answer-fill text-xl"></i></div>
+                                    <h4 class="font-heading font-bold text-lg text-foreground-950 mb-1">Interactive Quiz</h4>
+                                    <p class="text-foreground-600 font-body text-sm">Test your knowledge.</p>
+                                </div>
+                                <div onclick="navigate('comments')" class="group bg-background-50 rounded-xl p-6 border border-background-200 hover:border-accent-500 hover:shadow-lg transition-all cursor-pointer flex flex-col items-center text-center">
+                                    <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-background-200 text-accent-700 mb-4 group-hover:bg-accent-600 group-hover:text-background-50 transition-all duration-300"><i class="ri-discuss-fill text-xl"></i></div>
+                                    <h4 class="font-heading font-bold text-lg text-foreground-950 mb-1">Visitor Comments</h4>
+                                    <p class="text-foreground-600 font-body text-sm">Share your inspirations.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CATEGORY 3: Archives & Citations -->
+                        <div>
+                            <h3 class="font-heading text-2xl font-bold text-foreground-900 mb-6 border-b border-background-300 pb-2"><i class="ri-archive-drawer-line text-primary-700 mr-2"></i> Archives & Citations</h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+                                <div onclick="navigate('resources')" class="group bg-background-50 rounded-xl p-6 border border-background-200 hover:border-secondary-500 hover:shadow-lg transition-all cursor-pointer flex flex-col items-center text-center">
+                                    <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-background-200 text-secondary-800 mb-4 group-hover:bg-secondary-700 group-hover:text-background-50 transition-all duration-300"><i class="ri-links-fill text-xl"></i></div>
+                                    <h4 class="font-heading font-bold text-lg text-foreground-950 mb-1">Historical Resources</h4>
+                                    <p class="text-foreground-600 font-body text-sm">Curated databases.</p>
+                                </div>
+                                <div onclick="navigate('references')" class="group bg-background-50 rounded-xl p-6 border border-background-200 hover:border-secondary-500 hover:shadow-lg transition-all cursor-pointer flex flex-col items-center text-center">
+                                    <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-background-200 text-secondary-800 mb-4 group-hover:bg-secondary-700 group-hover:text-background-50 transition-all duration-300"><i class="ri-file-list-3-fill text-xl"></i></div>
+                                    <h4 class="font-heading font-bold text-lg text-foreground-950 mb-1">Academic References</h4>
+                                    <p class="text-foreground-600 font-body text-sm">Project citations.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- ================= SECTION: Polymath's Footsteps ================= -->
+            <section id="footsteps" class="page-section bg-background-50 pb-24">
+                <div class="relative w-full h-[400px] md:h-[500px] flex flex-col items-center justify-center overflow-hidden bg-secondary-900 border-b border-primary-800">
+                    <div class="absolute inset-0 opacity-20 bg-[url('images%20(1).jpg')] bg-cover bg-center mix-blend-screen grayscale sepia"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-secondary-950 via-transparent to-transparent opacity-90"></div>
+                    
+                    <div class="relative z-10 text-center px-4 pt-16">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-accent-900/40 text-accent-300 border border-accent-600/50 text-xs font-label font-bold tracking-wider uppercase mb-4 backdrop-blur-sm">A Journey Across Nations</span>
+                        <h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-background-50 mb-4 drop-shadow-md">Polymath's Footsteps</h2>
+                        <p class="font-body text-lg md:text-xl text-background-200 max-w-2xl mx-auto italic">Trace the extraordinary journey of Dr. Jose Rizal across the globe — from Calamba to Berlin, from Dapitan to eternity.</p>
+                    </div>
+                </div>
+
+                <div class="max-w-7xl mx-auto px-4 md:px-8 py-8 md:py-12">
+                    <div class="flex flex-wrap justify-center gap-2 md:gap-4 mb-10 border-b border-background-200 pb-6">
+                        <button onclick="filterLocations('all')" id="btn-filter-all" class="px-6 py-2 rounded-full font-label font-bold text-sm transition-all bg-primary-700 text-white shadow-md border border-primary-600">All Locations</button>
+                        <button onclick="filterLocations('asia')" id="btn-filter-asia" class="px-6 py-2 rounded-full font-label font-bold text-sm transition-all bg-background-100 text-foreground-700 hover:bg-background-200 border border-background-200">Asia & Pacific</button>
+                        <button onclick="filterLocations('europe')" id="btn-filter-europe" class="px-6 py-2 rounded-full font-label font-bold text-sm transition-all bg-background-100 text-foreground-700 hover:bg-background-200 border border-background-200">Europe</button>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 md:gap-8 mb-16">
+                        <div class="lg:col-span-2 bg-background-100 p-2 rounded-2xl shadow-sm border border-background-200 h-[400px] lg:h-auto min-h-[400px]">
+                            <iframe id="google-map-iframe" class="w-full h-full rounded-xl border-0 grayscale-[0.3] contrast-[1.1]" src="https://maps.google.com/maps?q=Calamba, Laguna, Philippines&t=&z=12&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                        
+                        <div class="lg:col-span-3 bg-background-50 p-6 md:p-10 rounded-2xl shadow-sm border border-background-200 flex flex-col relative overflow-hidden">
+                            <i class="ri-compasses-2-line absolute -bottom-10 -right-10 text-9xl text-background-200 opacity-30 pointer-events-none transform -rotate-12"></i>
+                            <div class="flex items-start gap-4 mb-6 relative z-10">
+                                <div class="w-12 h-12 rounded-full bg-primary-700 text-white flex items-center justify-center flex-shrink-0 mt-1 shadow-md border border-primary-600">
+                                    <i class="ri-map-pin-2-fill text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 id="detail-title" class="font-heading text-3xl font-bold text-foreground-950 mb-1">Calamba, Laguna</h3>
+                                    <p id="detail-subtitle" class="font-label text-sm text-foreground-600 font-medium">Philippines • 1861</p>
+                                </div>
+                            </div>
+                            <span class="inline-block px-3 py-1 bg-accent-100 text-accent-800 border border-accent-200 text-xs font-bold rounded mb-3 w-fit relative z-10">Description</span>
+                            <p id="detail-desc" class="font-body text-foreground-800 text-lg mb-8 leading-relaxed relative z-10">Birthplace of Dr. Jose Rizal on June 19, 1861.</p>
+                            <div class="bg-primary-50 rounded-xl p-6 border border-primary-200 mb-8 flex-grow relative z-10 shadow-inner">
+                                <span class="inline-block px-3 py-1 bg-primary-700 text-white text-xs font-bold rounded-full mb-3 shadow-sm">Why This Location Matters</span>
+                                <p id="detail-why" class="font-body text-foreground-900 leading-relaxed text-base font-medium">Born into a wealthy family of mixed Chinese, Japanese, and Filipino descent. His birthplace is now the Rizal Shrine, a national museum preserving his childhood home.</p>
+                            </div>
+                            <div class="grid grid-cols-2 gap-4 border-t border-background-200 pt-6 relative z-10">
+                                <div class="text-center border-r border-background-200">
+                                    <p class="font-label text-xs text-foreground-500 font-bold uppercase tracking-wider mb-1">Year</p>
+                                    <p id="detail-year" class="font-heading text-xl font-bold text-primary-800">1861</p>
+                                </div>
+                                <div class="text-center">
+                                    <p class="font-label text-xs text-foreground-500 font-bold uppercase tracking-wider mb-1">Country</p>
+                                    <p id="detail-country" class="font-heading text-xl font-bold text-primary-800">Philippines</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-8">
+                        <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950 mb-6 border-b border-background-200 pb-3"><i class="ri-book-3-line text-primary-700 mr-2 align-middle"></i>All Significant Locations</h3>
+                        <div id="locations-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= SECTION: Ideals ================= -->
+            <section id="ideals" class="page-section bg-background-50 pb-24">
+                <div class="relative w-full h-[400px] md:h-[500px] flex flex-col items-center justify-center overflow-hidden bg-secondary-900 border-b border-primary-800">
+                    <div class="absolute inset-0 opacity-40 bg-[url('images%20(5).jpg')] bg-cover bg-center mix-blend-screen grayscale sepia-[0.5]"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-secondary-950 via-secondary-900/80 to-transparent opacity-90"></div>
+                    
+                    <div class="relative z-10 text-center px-4 pt-16">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-accent-900/40 text-accent-300 border border-accent-600/50 text-xs font-label font-bold tracking-wider uppercase mb-4 backdrop-blur-sm">IDEALS & VISION</span>
+                        <h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-background-50 mb-4 drop-shadow-md">Social & Political Ideals</h2>
+                        <p class="font-body text-lg md:text-xl text-background-200 max-w-2xl mx-auto italic">"He who does not know how to look back at where he came from will never get to his destination."</p>
+                    </div>
+                </div>
+
+                <div class="max-w-4xl mx-auto px-4 md:px-8 py-12 md:py-16">
+                    <div class="text-center mb-12">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-primary-100 border border-primary-200 text-primary-800 text-xs font-label font-bold tracking-wider uppercase mb-4 shadow-sm">SOCIAL IDEALS</span>
+                        <h2 class="font-heading text-3xl md:text-4xl font-bold text-foreground-950 mb-4">Explanation of Social and Political Ideals</h2>
+                        <div class="w-16 h-1 bg-primary-600 mx-auto rounded-full"></div>
+                    </div>
+
+                    <div class="mb-16">
+                        <h3 class="font-heading text-2xl font-bold text-primary-800 border-b-2 border-primary-700 pb-2 mb-6 inline-block">Social Ideals of José Rizal</h3>
+                        <p class="font-body text-lg leading-relaxed mb-8 text-foreground-800">Dr. Jose Rizal believed that the true progress of the Philippines depended on building an educated, just, and united society. Through his novels, essays, poems, and letters, he encouraged Filipinos to uphold the values of equality, justice, education, nationalism, and moral responsibility.</p>
+                        
+                        <div class="space-y-6">
+                            <div class="bg-background-50 p-6 md:p-8 rounded-xl border-l-4 border-accent-600 shadow-sm transition-all hover:shadow-md">
+                                <h4 class="font-bold font-heading text-xl text-foreground-950 mb-3">As an Advocate of Equality and Justice</h4>
+                                <p class="font-body text-foreground-800 leading-relaxed">As one of the country’s reformists, Rizal strongly opposed discrimination, corruption, and the abuse of power during the Spanish colonial period. Through his novels <em>Noli Me Tangere</em> and <em>El Filibusterismo</em>, he exposed the injustices committed by corrupt friars and colonial officials. Rather than encouraging violence or revenge, Rizal believed that justice should be founded on equal treatment under the law, respect for human dignity, and the protection of fundamental rights.</p>
+                            </div>
+                            <div class="bg-background-50 p-6 md:p-8 rounded-xl border-l-4 border-accent-600 shadow-sm transition-all hover:shadow-md">
+                                <h4 class="font-bold font-heading text-xl text-foreground-950 mb-3">As an Advocate of Education</h4>
+                                <p class="font-body text-foreground-800 leading-relaxed">For Rizal, education was the most powerful instrument for achieving freedom and national progress. He believed that education would help Filipinos develop critical thinking, recognize injustice, and actively participate in building a better society. Rizal promoted an education that nurtured moral values, independent thinking, and civic responsibility.</p>
+                            </div>
+                            <div class="bg-background-50 p-6 md:p-8 rounded-xl border-l-4 border-accent-600 shadow-sm transition-all hover:shadow-md">
+                                <h4 class="font-bold font-heading text-xl text-foreground-950 mb-3">As a Nationalist</h4>
+                                <p class="font-body text-foreground-800 leading-relaxed">In his essays and historical writings, he promoted a form of nationalism founded on unity, patriotism, and civic responsibility rather than hatred toward Spain. He encouraged his fellow countrymen to embrace their cultural heritage, strengthen their national identity, and work together for the country's progress. His annotation of Antonio de Morga's <em>Sucesos de las Islas Filipinas</em> demonstrated his commitment to restoring pride in the rich history.</p>
+                            </div>
+                            <div class="bg-background-50 p-6 md:p-8 rounded-xl border-l-4 border-accent-600 shadow-sm transition-all hover:shadow-md">
+                                <h4 class="font-bold font-heading text-xl text-foreground-950 mb-3">As an Advocate for Women's Education</h4>
+                                <p class="font-body text-foreground-800 leading-relaxed">In his famous letter <em>To the Young Women of Malolos</em>, Rizal emphasized the important role of women in shaping the future. He encouraged Filipino women to pursue education, develop moral courage, and think independently. He believed that educated and virtuous women would raise responsible and patriotic citizens.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="font-heading text-2xl font-bold text-primary-800 border-b-2 border-primary-700 pb-2 mb-6 inline-block">Political Ideals of Dr. Jose Rizal</h3>
+                        <p class="font-body text-lg leading-relaxed mb-8 text-foreground-800">Rizal envisioned a Philippines governed by justice, equality, education, and responsible citizenship. Although he strongly criticized the abuses of the Spanish colonial government, he believed that lasting political change should be achieved through peaceful reforms, public education, and moral leadership rather than violent revolution.</p>
+                        
+                        <div class="space-y-6">
+                            <div class="bg-background-50 p-6 md:p-8 rounded-xl border border-background-200 shadow-sm">
+                                <h4 class="font-bold font-heading text-xl text-foreground-950 mb-3">As an Advocate for Political Reforms</h4>
+                                <p class="font-body text-foreground-800 leading-relaxed">Through his involvement in the Propaganda Movement, Rizal promoted reforms that would grant Filipinos equal rights within the Spanish political system. He advocated for freedom of speech and the press, equal protection under the law, representation in the Spanish Cortes, the secularization of parishes, and access to quality education.</p>
+                            </div>
+                            <div class="bg-background-50 p-6 md:p-8 rounded-xl border border-background-200 shadow-sm">
+                                <h4 class="font-bold font-heading text-xl text-foreground-950 mb-3">As an Advocate of Non-Violent Resistance</h4>
+                                <p class="font-body text-foreground-800 leading-relaxed">Rizal believed that a nation must first develop its dignity, education, and moral character before it could successfully achieve genuine independence. Unlike many revolutionaries of his time, Rizal believed that violence would only lead to unnecessary suffering and instability. Instead of taking up arms, he chose to fight through his novels, essays, and educational work.</p>
+                            </div>
+                            <div class="bg-background-50 p-6 md:p-8 rounded-xl border border-background-200 shadow-sm">
+                                <h4 class="font-bold font-heading text-xl text-foreground-950 mb-3">As a Visionary of a Progressive Filipino Society</h4>
+                                <p class="font-body text-foreground-800 leading-relaxed">Through the establishment of <em>La Liga Filipina</em>, Rizal envisioned a nation where citizens were educated, morally upright, and actively involved in public affairs. He believed that democracy could only flourish if people possessed civic responsibility, discipline, and a genuine concern for the common good.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= SECTION: Relevance ================= -->
+            <section id="relevance" class="page-section bg-background-50 pb-24">
+                <div class="relative w-full h-[400px] md:h-[500px] flex flex-col items-center justify-center overflow-hidden bg-secondary-900 border-b border-primary-800">
+                    <div class="absolute inset-0 opacity-50 bg-[url('images%20(2).jpg')] bg-cover bg-center mix-blend-screen grayscale sepia-[0.3]"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-secondary-950 via-secondary-900/80 to-transparent opacity-90"></div>
+                    
+                    <div class="relative z-10 text-center px-4 pt-16">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-accent-900/40 text-accent-300 border border-accent-600/50 text-xs font-label font-bold tracking-wider uppercase mb-4 backdrop-blur-sm">TIMELESS RELEVANCE</span>
+                        <h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-background-50 mb-4 drop-shadow-md">Relevance to the 21st Century</h2>
+                        <p class="font-body text-lg md:text-xl text-background-200 max-w-2xl mx-auto italic">"Rizal's greatest gift to contemporary Filipinos is a demanding hope."</p>
+                    </div>
+                </div>
+
+                <div class="max-w-4xl mx-auto px-4 md:px-8 py-12 md:py-16">
+                    <div class="text-center mb-16">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-primary-100 border border-primary-200 text-primary-800 text-xs font-label font-bold tracking-wider uppercase mb-4 shadow-sm">21ST CENTURY PHILIPPINES</span>
+                        <h2 class="font-heading text-3xl md:text-4xl font-bold text-foreground-950 mb-4">Relevance of Rizal's Ideals to 21st-Century Filipinos</h2>
+                        <div class="w-16 h-1 bg-primary-600 mx-auto rounded-full"></div>
+                    </div>
+
+                    <p class="font-body text-lg text-foreground-800 leading-relaxed mb-12 text-justify md:text-left">
+                        Jose Rizal's vision for a <strong class="font-bold">free, educated, and just Philippines</strong> continues to resonate deeply in contemporary Filipino society. His core ideals — <strong class="font-bold">national dignity through competence, social justice grounded in law, education as liberation</strong>, and <strong class="font-bold">active civic participation</strong> — provide a framework for understanding and addressing modern challenges. While the context has shifted from colonial oppression to issues like corruption, inequality, digital misinformation, and globalization, Rizal's principles remain a pertinent guide.
+                    </p>
+
+                    <div class="flex flex-col gap-8 md:gap-12">
+                        <div class="bg-white p-6 md:p-10 rounded-2xl shadow-sm border border-background-200 relative">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="w-12 h-12 rounded-full bg-primary-100 flex items-center justify-center text-primary-800 shrink-0 shadow-sm border border-primary-200">
+                                    <i class="ri-global-line text-2xl"></i>
+                                </div>
+                                <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950">National Identity in a Globalized World</h3>
+                            </div>
+                            <p class="font-body text-foreground-800 leading-relaxed text-lg mb-6">
+                                Rizal's nationalism was not xenophobic but focused on cultivating a Filipino identity built on <strong class="font-bold">dignity, character, and competence</strong>. He envisioned a nation that could stand "shoulder-to-shoulder with other nations" by developing its people's intellect and moral fiber. In the 21st century, this ideal challenges Filipinos to foster a unified national identity amid regional disparities, cultural fragmentation, and the pressures of migration.
+                            </p>
+                            <div class="bg-accent-50 border-l-4 border-accent-500 p-5 rounded-r-lg mb-4">
+                                <p class="font-label text-sm text-foreground-950 font-bold mb-1">Resonance:</p>
+                                <p class="font-body text-foreground-800 text-base leading-relaxed">Rizal's call for solidarity is especially relevant as the Philippines navigates economic neocolonialism and cultural fragmentation. His vision of a united Filipino identity, grounded in shared values, reminds citizens of their collective responsibility to the nation.</p>
+                            </div>
+                            <div class="bg-primary-50 border-l-4 border-primary-500 p-5 rounded-r-lg">
+                                <p class="font-label text-sm text-foreground-950 font-bold mb-1">Contemporary Struggle:</p>
+                                <p class="font-body text-foreground-800 text-base leading-relaxed">Despite recognizing the value of national pride, many Filipinos grapple with factionalism and loyalty to personalities over principles — a modern echo of the divisiveness Rizal critiqued.</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-6 md:p-10 rounded-2xl shadow-sm border border-background-200 relative">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="w-12 h-12 rounded-full bg-accent-100 flex items-center justify-center text-accent-800 shrink-0 shadow-sm border border-accent-200">
+                                    <i class="ri-scales-3-line text-2xl"></i>
+                                </div>
+                                <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950">Social Justice: From Colonial Abuse to Systemic Inequality</h3>
+                            </div>
+                            <p class="font-body text-foreground-800 leading-relaxed text-lg mb-6">
+                                Rizal's novels, <em class="italic">Noli Me Tangere</em> and <em class="italic">El Filibusterismo</em>, were profound critiques of systemic injustice, corruption, and impunity. He insisted that justice must be legal, transparent, and humane — a "stabilizing compass" for any society.
+                            </p>
+                            <div class="bg-accent-50 border-l-4 border-accent-500 p-5 rounded-r-lg mb-4">
+                                <p class="font-label text-sm text-foreground-950 font-bold mb-1">Resonance:</p>
+                                <p class="font-body text-foreground-800 text-base leading-relaxed">Rizal's warnings against "impunity, inequality, and extrajudicial shortcuts" directly speak to contemporary issues like political dynasties, corruption scandals, and human rights concerns. His belief that a nation rises when its people possess both intelligence and character frames the ongoing struggle against graft and social apathy.</p>
+                            </div>
+                            <div class="bg-primary-50 border-l-4 border-primary-500 p-5 rounded-r-lg">
+                                <p class="font-label text-sm text-foreground-950 font-bold mb-1">Contemporary Struggle:</p>
+                                <p class="font-body text-foreground-800 text-base leading-relaxed">The persistence of poverty, limited opportunities, and the abuse of power by those in office suggests that the "social cancer" Rizal identified — apathy and acceptance of the abnormal — remains a challenge. As one commentary notes, the tragedy is not that Rizal died in vain, but that many have become comfortable "celebrating the man while neglecting the ideals for which he lived."</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-6 md:p-10 rounded-2xl shadow-sm border border-background-200 relative">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="w-12 h-12 rounded-full bg-primary-100 flex items-center justify-center text-primary-800 shrink-0 shadow-sm border border-primary-200">
+                                    <i class="ri-graduation-cap-line text-2xl"></i>
+                                </div>
+                                <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950">Education as the Bedrock of Transformation</h3>
+                            </div>
+                            <p class="font-body text-foreground-800 leading-relaxed text-lg mb-6">
+                                For Rizal, education was the key to liberation — not merely the acquisition of knowledge, but the cultivation of <strong class="font-bold">critical thinking, moral integrity, and civic responsibility</strong>. He practiced this belief by establishing a school in Dapitan, teaching a wide range of subjects alongside practical skills.
+                            </p>
+                            <div class="bg-accent-50 border-l-4 border-accent-500 p-5 rounded-r-lg mb-4">
+                                <p class="font-label text-sm text-foreground-950 font-bold mb-1">Resonance:</p>
+                                <p class="font-body text-foreground-800 text-base leading-relaxed">Rizal's educational philosophy aligns with modern efforts to achieve Sustainable Development Goal 4 (Quality Education) and SDG 16 (Peace, Justice, and Strong Institutions). Studies show that integrating Rizal's principles into curricula can significantly enhance students' social consciousness and moral integrity.</p>
+                            </div>
+                            <div class="bg-primary-50 border-l-4 border-primary-500 p-5 rounded-r-lg">
+                                <p class="font-label text-sm text-foreground-950 font-bold mb-1">Contemporary Struggle & Example:</p>
+                                <p class="font-body text-foreground-800 text-base leading-relaxed">While the Rizal Law (RA 1425) mandates the study of his life and works, some students view it as a mere compliance requirement. However, when education is made experiential and critical, it inspires action. The EDSA People Power Revolution is cited as a historical example of an informed citizenry, armed with knowledge, successfully challenging tyranny through peaceful means — a direct application of Rizal's belief in education as a tool for social change.</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-6 md:p-10 rounded-2xl shadow-sm border border-background-200 relative">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="w-12 h-12 rounded-full bg-accent-100 flex items-center justify-center text-accent-800 shrink-0 shadow-sm border border-accent-200">
+                                    <i class="ri-building-4-line text-2xl"></i>
+                                </div>
+                                <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950">Civic Engagement: The "Dapitan Model" of Local Action</h3>
+                            </div>
+                            <p class="font-body text-foreground-800 leading-relaxed text-lg mb-6">
+                                Rizal's exile in Dapitan serves as a powerful case study in grassroots civic engagement. He used his knowledge in ophthalmology, engineering, and agriculture to improve his community, demonstrating that <strong class="font-bold">change scales from the neighborhood to the nation</strong>.
+                            </p>
+                            <div class="bg-accent-50 border-l-4 border-accent-500 p-5 rounded-r-lg mb-4">
+                                <p class="font-label text-sm text-foreground-950 font-bold mb-1">Resonance:</p>
+                                <p class="font-body text-foreground-800 text-base leading-relaxed">This "Dapitan model" encourages modern Filipinos to "serve locally" — joining PTAs, assisting in barangay clean-ups, volunteering in medical missions, or participating in community gardens. It reframes civic duty as an everyday, practical responsibility rather than a grand political gesture.</p>
+                            </div>
+                            <div class="bg-primary-50 border-l-4 border-primary-500 p-5 rounded-r-lg">
+                                <p class="font-label text-sm text-foreground-950 font-bold mb-1">Contemporary Example:</p>
+                                <p class="font-body text-foreground-800 text-base leading-relaxed">The call for "Dapitan-style" pilot projects — such as barangay libraries with tutoring, community-managed gardens, and transparent local dashboards — seeks to apply Rizal's hands-on approach to modern local governance and community development.</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-primary-50 p-6 md:p-10 rounded-2xl shadow-sm border border-primary-200 relative">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="w-12 h-12 rounded-lg bg-primary-700 flex items-center justify-center text-white shrink-0 shadow-sm">
+                                    <i class="ri-star-fill text-2xl"></i>
+                                </div>
+                                <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950">Conclusion: A Demanding Hope for the Future</h3>
+                            </div>
+                            <p class="font-body text-foreground-900 leading-relaxed text-lg">
+                                Rizal's greatest gift to contemporary Filipinos is a "<strong class="font-bold">demanding hope</strong>." He taught that love of country is a discipline — a combination of <strong class="font-bold">intellectual rigor, moral courage, and patient institution-building</strong>. While many of the social evils he fought persist in new forms, his legacy offers a working blueprint: how to think clearly, participate honorably, and build a nation that is <strong class="font-bold">intelligent, just, and free</strong>. The enduring relevance of his ideals is confirmed by the continuous scholarly and public discourse that seeks to apply his 19th-century vision to 21st-century challenges.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= SECTION: Impact & Legacy ================= -->
+            <section id="impact" class="page-section bg-background-50 pb-24">
+                <div class="relative w-full h-[400px] md:h-[500px] flex flex-col items-center justify-center overflow-hidden bg-secondary-900 border-b border-primary-800">
+                    <div class="absolute inset-0 opacity-40 bg-[url('images%20(3).jpg')] bg-cover bg-center mix-blend-luminosity grayscale sepia-[0.4]"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-secondary-950 via-secondary-900/80 to-transparent opacity-90"></div>
+                    
+                    <div class="relative z-10 text-center px-4 pt-16">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-accent-900/40 text-accent-300 border border-accent-600/50 text-xs font-label font-bold tracking-wider uppercase mb-4 backdrop-blur-sm">ENDURING INFLUENCE</span>
+                        <h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-background-50 mb-4 drop-shadow-md">Impact & Legacy</h2>
+                        <p class="font-body text-lg md:text-xl text-background-200 max-w-2xl mx-auto italic">"The youth is the hope of our future."</p>
+                    </div>
+                </div>
+
+                <div class="max-w-5xl mx-auto px-4 md:px-8 py-12 md:py-16">
+                    <div class="text-center mb-16">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-primary-100 border border-primary-200 text-primary-800 text-xs font-label font-bold tracking-wider uppercase mb-4 shadow-sm">FIVE PILLARS OF LEGACY</span>
+                        <h2 class="font-heading text-3xl md:text-4xl font-bold text-foreground-950 mb-4">How Rizal's Life Changed the Philippines Forever</h2>
+                        <div class="w-16 h-1 bg-primary-600 mx-auto rounded-full"></div>
+                    </div>
+                    
+                    <div class="flex flex-col gap-6 md:gap-8">
+                        <div class="bg-background-50 p-8 md:p-10 rounded-2xl shadow-sm border border-background-200 hover:shadow-md transition-shadow relative overflow-hidden">
+                            <div class="flex items-center gap-5 mb-5">
+                                <div class="w-12 h-12 rounded flex items-center justify-center text-white font-heading font-bold text-xl shrink-0" style="background-color: #A52A2A;">A</div>
+                                <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950">Awakening National Consciousness</h3>
+                            </div>
+                            <p class="font-body text-foreground-800 leading-relaxed text-lg">
+                                Rizal's seminal novels, <strong class="font-bold italic">Noli Me Tángere</strong> <strong class="font-bold">(1887)</strong> and <strong class="font-bold italic">El Filibusterismo</strong> <strong class="font-bold">(1891)</strong>, exposed the systemic corruption of Spanish colonial rule and religious authorities. By depicting the lived reality of Filipinos, his writings forged a <strong class="font-bold">shared national identity</strong> and provided the intellectual spark for the <strong class="font-bold">1896 Philippine Revolution</strong>.
+                            </p>
+                        </div>
+                        
+                        <div class="bg-background-50 p-8 md:p-10 rounded-2xl shadow-sm border border-background-200 hover:shadow-md transition-shadow relative overflow-hidden">
+                            <div class="flex items-center gap-5 mb-5">
+                                <div class="w-12 h-12 rounded flex items-center justify-center text-white font-heading font-bold text-xl shrink-0" style="background-color: #D69E2E;">B</div>
+                                <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950">Education & Non-Violent Civic Reform</h3>
+                            </div>
+                            <p class="font-body text-foreground-800 leading-relaxed text-lg">
+                                Rizal consistently advocated for social reform through <strong class="font-bold">education, freedom of speech, and civic empowerment</strong> rather than immediate armed revolt. Through essays like <em class="italic">To the Young Women of Malolos</em> and the establishment of <strong class="font-bold">La Liga Filipina</strong>, he argued that critical thinking and personal integrity are essential prerequisites for true self-governance.
+                            </p>
+                        </div>
+
+                        <div class="bg-background-50 p-8 md:p-10 rounded-2xl shadow-sm border border-background-200 hover:shadow-md transition-shadow relative overflow-hidden">
+                            <div class="flex items-center gap-5 mb-5">
+                                <div class="w-12 h-12 rounded flex items-center justify-center text-white font-heading font-bold text-xl shrink-0" style="background-color: #8B4513;">C</div>
+                                <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950">Reclaiming Pre-Colonial History</h3>
+                            </div>
+                            <p class="font-body text-foreground-800 leading-relaxed text-lg">
+                                To counter colonial narratives that framed indigenous Filipinos as uncivilized prior to Spanish contact, Rizal meticulously annotated Antonio de Morga's <strong class="font-bold italic">Sucesos de las Islas Filipinas</strong> <strong class="font-bold">(1609)</strong>. His annotations highlighted <strong class="font-bold">pre-colonial Filipino trade, literacy, and social structures</strong>, restoring pride in the nation's heritage.
+                            </p>
+                        </div>
+
+                        <div class="bg-background-50 p-8 md:p-10 rounded-2xl shadow-sm border border-background-200 hover:shadow-md transition-shadow relative overflow-hidden">
+                            <div class="flex items-center gap-5 mb-5">
+                                <div class="w-12 h-12 rounded flex items-center justify-center text-white font-heading font-bold text-xl shrink-0" style="background-color: #A52A2A;">D</div>
+                                <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950">Global Anti-Colonial Impact</h3>
+                            </div>
+                            <p class="font-body text-foreground-800 leading-relaxed text-lg">
+                                Rizal's impact extended beyond the Philippines. In <strong class="font-bold">1902</strong>, Congressman <strong class="font-bold">Henry Cooper</strong> recited Rizal's final poem, <em class="italic">Mi Último Adiós</em>, on the floor of the U.S. House of Representatives to demonstrate the intellectual maturity of the Filipino people, directly influencing the passage of the <strong class="font-bold">Philippine Organic Act</strong>.
+                            </p>
+                        </div>
+                        
+                        <div class="bg-background-50 p-8 md:p-10 rounded-2xl shadow-sm border border-background-200 hover:shadow-md transition-shadow relative overflow-hidden">
+                            <div class="flex items-center gap-5 mb-5">
+                                <div class="w-12 h-12 rounded flex items-center justify-center text-white font-heading font-bold text-xl shrink-0" style="background-color: #D69E2E;">E</div>
+                                <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950">Institutional Memory via RA 1425 (The Rizal Law)</h3>
+                            </div>
+                            <p class="font-body text-foreground-800 leading-relaxed text-lg">
+                                Enacted in <strong class="font-bold">1956, Republic Act 1425</strong> mandates the study of Rizal's life, works, and writings across all Philippine educational institutions, ensuring his legacy remains <strong class="font-bold">central to national discourse</strong> and the formation of Filipino identity.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= SECTION: Writings ================= -->
+            <section id="writings" class="page-section bg-background-50 pb-24">
+                <div class="relative w-full h-[400px] md:h-[500px] flex flex-col items-center justify-center overflow-hidden bg-secondary-900 border-b border-primary-800">
+                    <div class="absolute inset-0 opacity-40 bg-[url('images%20(99).jpg')] bg-cover bg-center mix-blend-screen grayscale sepia-[0.5]"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-secondary-950 via-secondary-900/80 to-transparent opacity-90"></div>
+                    
+                    <div class="relative z-10 text-center px-4 pt-16">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-accent-900/40 text-accent-300 border border-accent-600/50 text-xs font-label font-bold tracking-wider uppercase mb-4 backdrop-blur-sm">LITERARY LEGACY</span>
+                        <h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-background-50 mb-4 drop-shadow-md">Writings</h2>
+                        <p class="font-body text-lg md:text-xl text-background-200 max-w-2xl mx-auto italic">"He who does not love his own language is worse than an animal and smelly fish."</p>
+                    </div>
+                </div>
+
+                <div class="max-w-5xl mx-auto px-4 md:px-8 py-12 md:py-16">
+                    <div class="text-center mb-12">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-primary-100 border border-primary-200 text-primary-800 text-xs font-label font-bold tracking-wider uppercase mb-4 shadow-sm">MAJOR WORKS</span>
+                        <h2 class="font-heading text-3xl md:text-4xl font-bold text-foreground-950 mb-4">The Pen That Shook an Empire</h2>
+                        <div class="w-16 h-1 bg-primary-600 mx-auto rounded-full"></div>
+                    </div>
+
+                    <div class="bg-background-50 rounded-2xl border border-background-200 shadow-sm hover:shadow-md transition-shadow overflow-hidden mb-8 flex flex-col md:flex-row">
+                        <div class="md:w-1/3 shrink-0 bg-background-100 p-6 flex items-center justify-center border-b md:border-b-0 md:border-r border-background-200">
+                            <img src="images.webp" alt="Noli Me Tangere" class="w-full max-w-[200px] h-auto shadow-md rounded-sm object-cover">
+                        </div>
+                        <div class="p-6 md:p-8 md:w-2/3 flex flex-col justify-center">
+                            <div class="flex items-center gap-3 mb-3">
+                                <span class="bg-accent-100 border border-accent-200 text-accent-800 px-3 py-1 rounded-full text-xs font-label font-bold">Novel</span>
+                                <span class="text-foreground-500 font-label text-sm font-medium tracking-wide">1887</span>
+                            </div>
+                            <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950 mb-4">Noli Me Tangere (Touch Me Not)</h3>
+                            <p class="font-body text-foreground-800 leading-relaxed mb-6 text-lg">
+                                Rizal's first and most celebrated novel, written primarily in Berlin. It follows Crisóstomo Ibarra, a young Filipino who returns home after studying in Europe, only to find the Philippines in the grip of corrupt friars and colonial authorities. The novel introduced characters like Sisa, Elias, Maria Clara, Padre Damaso, and Padre Salvi — archetypes that embodied the sufferings of Filipinos under colonial rule.
+                            </p>
+                            <div class="bg-primary-50 border border-primary-200 rounded-xl p-5 shadow-inner">
+                                <h4 class="font-heading font-bold text-primary-900 mb-2 text-lg">Historical Significance:</h4>
+                                <p class="font-body text-primary-900 leading-relaxed">
+                                    The novel exposed the evils of the Spanish colonial regime and the Catholic friars. It became the catalyst for Filipino nationalism and is credited with awakening the consciousness of the Filipino people. The Gomburza execution is woven into its narrative, and it was banned in the Philippines by the Spanish colonial government.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-background-50 rounded-2xl border border-background-200 shadow-sm hover:shadow-md transition-shadow overflow-hidden mb-12 flex flex-col md:flex-row">
+                        <div class="md:w-1/3 shrink-0 bg-background-100 p-6 flex items-center justify-center border-b md:border-b-0 md:border-r border-background-200">
+                            <img src="images (100).png" alt="El Filibusterismo" class="w-full max-w-[200px] h-auto shadow-md rounded-sm object-cover">
+                        </div>
+                        <div class="p-6 md:p-8 md:w-2/3 flex flex-col justify-center">
+                            <div class="flex items-center gap-3 mb-3">
+                                <span class="bg-accent-100 border border-accent-200 text-accent-800 px-3 py-1 rounded-full text-xs font-label font-bold">Novel</span>
+                                <span class="text-foreground-500 font-label text-sm font-medium tracking-wide">1891</span>
+                            </div>
+                            <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950 mb-4">El Filibusterismo (The Reign of Greed)</h3>
+                            <p class="font-body text-foreground-800 leading-relaxed mb-6 text-lg">
+                                The darker sequel to Noli Me Tangere, published in Ghent, Belgium. Crisóstomo Ibarra returns as Simoun, a wealthy and vengeful jeweler who plots a violent revolution against the colonial government. The novel reflects Rizal's growing disillusionment with peaceful reform and explores themes of revenge, greed, and the moral costs of revolution.
+                            </p>
+                            <div class="bg-primary-50 border border-primary-200 rounded-xl p-5 shadow-inner">
+                                <h4 class="font-heading font-bold text-primary-900 mb-2 text-lg">Historical Significance:</h4>
+                                <p class="font-body text-primary-900 leading-relaxed">
+                                    A more mature and cynical work than its predecessor, El Filibusterismo depicts the deepening crisis of colonial society and the radicalization of Filipino reformers. It remains a foundational text for understanding the intellectual debates surrounding revolution vs. reform in Philippine history.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-background-50 rounded-2xl border border-background-200 shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 mb-8">
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="bg-accent-100 border border-accent-200 text-accent-800 px-3 py-1 rounded-full text-xs font-label font-bold">Poem</span>
+                            <span class="text-foreground-500 font-label text-sm font-medium tracking-wide">1896</span>
+                        </div>
+                        <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950 mb-4">Mi Ultimo Adios (My Last Farewell)</h3>
+                        <p class="font-body text-foreground-800 leading-relaxed mb-6 text-lg">
+                            Rizal's final poem, written on the eve of his execution on December 30, 1896. The poem is a farewell to his beloved Philippines, expressing love for his country even as he faces death. He entrusts his legacy to the Filipino people and prays for their liberation.
+                        </p>
+                        <div class="bg-primary-50 border border-primary-200 rounded-xl p-5 shadow-inner">
+                            <h4 class="font-heading font-bold text-primary-900 mb-2 text-lg">Historical Significance:</h4>
+                            <p class="font-body text-primary-900 leading-relaxed">
+                                Perhaps the most iconic poem in Philippine literature, it was recited by Congressman Henry Cooper in the U.S. House of Representatives in 1902, influencing the Philippine Organic Act. It remains a national treasure and is memorized by Filipino students nationwide.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-background-50 rounded-2xl border border-background-200 shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 mb-8">
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="bg-accent-100 border border-accent-200 text-accent-800 px-3 py-1 rounded-full text-xs font-label font-bold">Poem</span>
+                            <span class="text-foreground-500 font-label text-sm font-medium tracking-wide">1879</span>
+                        </div>
+                        <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950 mb-4">To the Filipino Youth (A la Juventud Filipina)</h3>
+                        <p class="font-body text-foreground-800 leading-relaxed mb-6 text-lg">
+                            Written when Rizal was only eighteen years old and published in Manila. The poem encourages the Filipino youth to cultivate their talents, intelligence, and love for country. It argues that the youth hold the future of the nation in their hands.
+                        </p>
+                        <div class="bg-primary-50 border border-primary-200 rounded-xl p-5 shadow-inner">
+                            <h4 class="font-heading font-bold text-primary-900 mb-2 text-lg">Historical Significance:</h4>
+                            <p class="font-body text-primary-900 leading-relaxed">
+                                This poem won Rizal his first literary prize and established his reputation as a prodigious writer. It embodies his lifelong belief in education and youth empowerment as the foundation of national progress.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-background-50 rounded-2xl border border-background-200 shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 mb-8">
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="bg-accent-100 border border-accent-200 text-accent-800 px-3 py-1 rounded-full text-xs font-label font-bold">Essay</span>
+                            <span class="text-foreground-500 font-label text-sm font-medium tracking-wide">1889</span>
+                        </div>
+                        <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950 mb-4">Letter to the Young Women of Malolos</h3>
+                        <p class="font-body text-foreground-800 leading-relaxed mb-6 text-lg">
+                            Written in response to a group of young women from Malolos, Bulacan who petitioned for permission to establish a night school. Rizal's letter praises their courage and urges them to pursue education, develop independent thinking, and embrace moral responsibility.
+                        </p>
+                        <div class="bg-primary-50 border border-primary-200 rounded-xl p-5 shadow-inner">
+                            <h4 class="font-heading font-bold text-primary-900 mb-2 text-lg">Historical Significance:</h4>
+                            <p class="font-body text-primary-900 leading-relaxed">
+                                A landmark feminist text in Philippine literature, it challenged the prevailing notion that women were intellectually inferior. Rizal argued that educated women were essential partners in nation-building and the moral development of society.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-background-50 rounded-2xl border border-background-200 shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 mb-8">
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="bg-accent-100 border border-accent-200 text-accent-800 px-3 py-1 rounded-full text-xs font-label font-bold">Essay</span>
+                            <span class="text-foreground-500 font-label text-sm font-medium tracking-wide">1890</span>
+                        </div>
+                        <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950 mb-4">The Indolence of the Filipinos (La Indolencia de los Filipinos)</h3>
+                        <p class="font-body text-foreground-800 leading-relaxed mb-6 text-lg">
+                            A two-part essay published in La Solidaridad that systematically refutes the colonial myth that Filipinos are inherently lazy. Rizal traces Filipino "indolence" to colonial policies — forced labor, unjust taxation, and lack of economic opportunity — rather than racial character.
+                        </p>
+                        <div class="bg-primary-50 border border-primary-200 rounded-xl p-5 shadow-inner">
+                            <h4 class="font-heading font-bold text-primary-900 mb-2 text-lg">Historical Significance:</h4>
+                            <p class="font-body text-primary-900 leading-relaxed">
+                                This essay remains a brilliant piece of anti-colonial scholarship, demonstrating Rizal's analytical rigor and commitment to defending Filipino dignity against racist colonial narratives.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-background-50 rounded-2xl border border-background-200 shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 mb-8">
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="bg-accent-100 border border-accent-200 text-accent-800 px-3 py-1 rounded-full text-xs font-label font-bold">Essay</span>
+                            <span class="text-foreground-500 font-label text-sm font-medium tracking-wide">1889-1890</span>
+                        </div>
+                        <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950 mb-4">The Philippines a Century Hence (Filipinas Dentro de Cien Años)</h3>
+                        <p class="font-body text-foreground-800 leading-relaxed mb-6 text-lg">
+                            An ambitious historical essay predicting the future of the Philippines. Rizal argued that the Philippines could not remain a Spanish colony indefinitely and would either gain independence or be colonized by another power — possibly the United States or another European nation.
+                        </p>
+                        <div class="bg-primary-50 border border-primary-200 rounded-xl p-5 shadow-inner">
+                            <h4 class="font-heading font-bold text-primary-900 mb-2 text-lg">Historical Significance:</h4>
+                            <p class="font-body text-primary-900 leading-relaxed">
+                                Remarkably prescient, this essay predicted the Philippine Revolution and even the subsequent American colonization. It remains a cornerstone of Filipino political thought and a testament to Rizal's geopolitical insight.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-background-50 rounded-2xl border border-background-200 shadow-sm hover:shadow-md transition-shadow p-6 md:p-8">
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="bg-accent-100 border border-accent-200 text-accent-800 px-3 py-1 rounded-full text-xs font-label font-bold">Historical Commentary</span>
+                            <span class="text-foreground-500 font-label text-sm font-medium tracking-wide">1890</span>
+                        </div>
+                        <h3 class="font-heading text-2xl md:text-3xl font-bold text-foreground-950 mb-4">Annotations to Antonio de Morga's Sucesos de las Islas Filipinas</h3>
+                        <p class="font-body text-foreground-800 leading-relaxed mb-6 text-lg">
+                            Rizal's scholarly annotation of Antonio de Morga's 1609 historical work on the Philippines. Through extensive footnotes, Rizal highlighted pre-colonial Filipino achievements in governance, trade, literacy, and social organization.
+                        </p>
+                        <div class="bg-primary-50 border border-primary-200 rounded-xl p-5 shadow-inner">
+                            <h4 class="font-heading font-bold text-primary-900 mb-2 text-lg">Historical Significance:</h4>
+                            <p class="font-body text-primary-900 leading-relaxed">
+                                This work was a direct counter to colonial narratives that portrayed Filipinos as primitive before Spanish contact. It laid the groundwork for modern Filipino historiography and the reclamation of indigenous heritage.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- ================= SECTION: Interact (Chatbot & Quotes) ================= -->
+            <section id="interact" class="page-section bg-background-50 pb-24">
+                <div class="relative w-full h-[400px] md:h-[500px] flex flex-col items-center justify-center overflow-hidden bg-secondary-900 border-b border-primary-800">
+                    <div class="absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center mix-blend-screen grayscale sepia-[0.5]"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-secondary-950 via-secondary-900/80 to-transparent opacity-90"></div>
+                    
+                    <div class="relative z-10 text-center px-4 pt-16">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-accent-900/40 text-accent-300 border border-accent-600/50 text-xs font-label font-bold tracking-wider uppercase mb-4 backdrop-blur-sm">DIGITAL ENGAGEMENT</span>
+                        <h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-background-50 mb-4 drop-shadow-md">Interact with His Legacy</h2>
+                        <p class="font-body text-lg md:text-xl text-background-200 max-w-2xl mx-auto italic">"Simulated conversations and timeless wisdom at your fingertips."</p>
+                    </div>
+                </div>
+
+                <div class="max-w-5xl mx-auto px-4 md:px-8 py-12 md:py-16">
+                    <div class="text-center mb-12">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-primary-100 border border-primary-200 text-primary-800 text-xs font-label font-bold tracking-wider uppercase mb-4 shadow-sm">SIMULATIONS & QUOTES</span>
+                        <h2 class="font-heading text-3xl md:text-4xl font-bold text-foreground-950 mb-4">Experience Rizal in the Digital Age</h2>
+                        <div class="w-16 h-1 bg-primary-600 mx-auto rounded-full"></div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                        <div class="bg-background-50 p-8 md:p-10 rounded-xl shadow-md border border-background-200 text-center flex flex-col items-center justify-start h-full">
+                            <h3 class="font-heading text-2xl md:text-3xl font-bold text-secondary-900 mb-4">Talk to Rizal AI</h3>
+                            <p class="font-body text-foreground-700 text-base md:text-lg mb-8 leading-relaxed">
+                                Have an interactive simulated conversation with an AI chatbot inspired by Rizal's life, writings, and speeches.
+                            </p>
+                            <button onclick="openChatbot()" class="mt-auto px-8 py-3 bg-secondary-800 text-background-50 font-label font-bold rounded-full hover:bg-secondary-900 transition-colors shadow-sm cursor-pointer flex items-center gap-2"><i class="ri-chat-voice-line text-lg"></i> Open Chatbot</button>
+                        </div>
+
+                        <div class="bg-background-50 p-8 md:p-10 rounded-xl shadow-md border border-background-200 text-center flex flex-col items-center justify-start h-full">
+                            <h3 class="font-heading text-2xl md:text-3xl font-bold text-secondary-900 mb-4">Wisdom of Rizal Quote Generator</h3>
+                            <p class="font-body text-foreground-700 text-base md:text-lg mb-8 leading-relaxed">
+                                Click below to randomly generate powerful quotes by Dr. Jose Rizal categorized by themes like education, youth, and nationalism.
+                            </p>
+                            <button onclick="generateRizalQuote()" class="px-8 py-3 bg-secondary-800 text-background-50 font-label font-bold rounded-full hover:bg-secondary-900 transition-colors shadow-sm mb-8 cursor-pointer flex items-center gap-2"><i class="ri-refresh-line text-lg"></i> Generate Quote</button>
+                            
+                            <div class="mt-auto min-h-[80px] flex items-center justify-center italic font-bold text-secondary-800 font-heading text-lg md:text-xl transition-opacity duration-300 px-4" id="quote-display">
+                                "Ang hindi marunong lumingon sa pinanggalingan ay hindi makakarating sa paroroonan."
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- ================= SECTION: Quiz ================= -->
+            <section id="quiz" class="page-section bg-background-50 pb-24">
+                <div class="relative w-full h-[400px] md:h-[500px] flex flex-col items-center justify-center overflow-hidden bg-secondary-900 border-b border-primary-800">
+                    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat grayscale sepia-[0.5] opacity-40 mix-blend-screen" style="background-image: linear-gradient(rgba(15, 10, 6, 0.25), rgba(15, 10, 6, 0.45)), url('images%20(4).jpg');"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-secondary-950 via-secondary-900/80 to-transparent opacity-90"></div>
+                    
+                    <div class="relative z-10 text-center px-4 pt-16">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-accent-900/40 text-accent-300 border border-accent-600/50 text-xs font-label font-bold tracking-wider uppercase mb-4 backdrop-blur-sm">TEST YOUR KNOWLEDGE</span>
+                        <h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-background-50 mb-4 drop-shadow-md">Rizal Quiz</h2>
+                        <p class="font-body text-lg md:text-xl text-background-200 max-w-2xl mx-auto italic">10 questions. Can you score a perfect 10?</p>
+                    </div>
+                </div>
+
+                <div class="max-w-3xl mx-auto px-4 md:px-8 py-12 md:py-16">
+                    <div class="text-center mb-10">
+                        <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4 shadow-sm border border-primary-200">
+                            <i class="ri-chat-3-fill text-3xl text-primary-700"></i>
+                        </div>
+                        <h2 class="font-heading text-3xl md:text-4xl font-bold text-foreground-950 mb-4">Ready to Challenge Yourself?</h2>
+                        <div class="w-16 h-1 bg-primary-600 mx-auto rounded-full"></div>
+                        <p class="font-body text-lg text-foreground-700 mt-6">Answer 10 random questions regarding the life and works of Dr. Jose Rizal.</p>
+                    </div>
+                    
+                    <div id="quiz-container" class="bg-background-100 rounded-2xl shadow-md border border-background-200 p-8 md:p-12 relative overflow-hidden">
+                        <div id="quiz-start" class="text-center relative z-10 py-8">
+                            <div class="w-24 h-24 bg-primary-200 rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm border border-primary-300">
+                                <i class="ri-brain-line text-5xl text-primary-800"></i>
+                            </div>
+                            <h3 class="font-heading text-3xl font-bold mb-4 text-foreground-950">Are you ready?</h3>
+                            <p class="font-body text-foreground-700 mb-8 max-w-sm mx-auto">Challenge yourself with questions derived from historical records and his biographers.</p>
+                            <button onclick="startQuiz()" class="px-10 py-4 bg-primary-700 text-white font-label font-bold text-lg rounded-full hover:bg-primary-800 transition-all shadow-md border border-primary-600">Start Quiz</button>
+                        </div>
+
+                        <div id="quiz-active" class="hidden relative z-10">
+                            <div class="flex justify-between items-center text-sm font-label text-primary-900 font-bold mb-8 bg-primary-100 py-2 px-4 rounded-lg border border-primary-200">
+                                <span id="quiz-progress" class="tracking-wide uppercase text-xs">Question 1 of 10</span>
+                                <span id="quiz-score" class="bg-primary-800 text-white px-3 py-1 rounded-full text-xs">Score: 0</span>
+                            </div>
+                            <h3 id="quiz-question" class="font-heading text-2xl md:text-3xl font-bold text-foreground-950 mb-8 leading-tight"></h3>
+                            <div id="quiz-options" class="flex flex-col gap-4"></div>
+                            <div class="mt-10 text-right">
+                                <button id="quiz-next-btn" onclick="nextQuestion()" class="hidden px-8 py-3 bg-secondary-900 text-white font-label font-bold rounded-lg hover:bg-secondary-800 transition-all shadow-md">Next Question &rarr;</button>
+                            </div>
+                        </div>
+
+                        <div id="quiz-result" class="hidden text-center py-10 relative z-10">
+                            <i id="result-icon" class="text-7xl mb-6 block text-accent-700 drop-shadow-sm"></i>
+                            <h3 class="font-heading text-4xl font-bold mb-4 text-foreground-950">Quiz Complete!</h3>
+                            <p id="result-text" class="text-xl font-body text-foreground-800 mb-10"></p>
+                            <button onclick="startQuiz()" class="px-8 py-3 bg-primary-700 text-white font-label font-bold rounded-lg hover:bg-primary-800 transition-all shadow-sm"><i class="ri-refresh-line mr-2 align-bottom text-lg"></i> Try Again</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= SECTION: Visitor Comments ================= -->
+            <section id="comments" class="page-section bg-background-50 pb-24">
+                <div class="relative w-full h-[400px] md:h-[500px] flex flex-col items-center justify-center overflow-hidden bg-secondary-900 border-b border-primary-800">
+                    <div class="absolute inset-0 opacity-40 bg-[url('images%20(6).png')] bg-cover bg-center mix-blend-screen grayscale sepia-[0.5]"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-secondary-950 via-secondary-900/80 to-transparent opacity-90"></div>
+                    
+                    <div class="relative z-10 text-center px-4 pt-16">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-accent-900/40 text-accent-300 border border-accent-600/50 text-xs font-label font-bold tracking-wider uppercase mb-4 backdrop-blur-sm">SHARE YOUR THOUGHTS</span>
+                        <h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-background-50 mb-4 drop-shadow-md">Visitor Comments</h2>
+                        <p class="font-body text-lg md:text-xl text-background-200 max-w-2xl mx-auto italic">We value your reflections. Share what Rizal means to you.</p>
+                    </div>
+                </div>
+
+                <div class="max-w-5xl mx-auto px-4 md:px-8 py-12 md:py-16">
+                    <div class="text-center mb-12">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-primary-100 border border-primary-200 text-primary-800 text-xs font-label font-bold tracking-wider uppercase mb-4 shadow-sm">REFLECTIONS</span>
+                        <h2 class="font-heading text-3xl md:text-4xl font-bold text-foreground-950 mb-4">Leave a Comment</h2>
+                        <div class="w-16 h-1 bg-primary-600 mx-auto rounded-full"></div>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+                        <div class="lg:col-span-1">
+                            <div class="bg-background-50 p-8 rounded-2xl border border-background-200 shadow-sm sticky top-24">
+                                <h3 class="font-heading text-2xl font-bold mb-6 border-b border-background-300 pb-3 text-foreground-950"><i class="ri-pencil-fill text-primary-700 mr-2"></i> Leave a Comment</h3>
+                                <form onsubmit="event.preventDefault(); alert('Comment feature is a UI demonstration. Comments are not saved to a database.');">
+                                    <div class="mb-5">
+                                        <label class="block font-label text-sm font-bold text-foreground-800 mb-2 tracking-wide" for="name">Your Name</label>
+                                        <input type="text" id="name" class="w-full px-4 py-3 border border-background-300 rounded-lg focus:outline-none focus:border-primary-600 focus:ring-1 focus:ring-primary-600 bg-background-100 text-foreground-900 transition-all font-body text-lg" required placeholder="e.g. Juan dela Cruz">
+                                    </div>
+                                    <div class="mb-6">
+                                        <label class="block font-label text-sm font-bold text-foreground-800 mb-2 tracking-wide" for="comment">Your Thoughts</label>
+                                        <textarea id="comment" rows="5" class="w-full px-4 py-3 border border-background-300 rounded-lg focus:outline-none focus:border-primary-600 focus:ring-1 focus:ring-primary-600 bg-background-100 text-foreground-900 transition-all font-body text-lg resize-none" required placeholder="How does Rizal inspire you today?"></textarea>
+                                    </div>
+                                    <button type="submit" class="w-full py-3 bg-primary-700 text-white font-label font-bold rounded-lg hover:bg-primary-800 transition-all shadow-md">Post Comment</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-2 space-y-5" id="comments-list">
+                            <div class="bg-background-50 p-10 rounded-2xl border-2 border-dashed border-background-300 shadow-sm text-center flex flex-col items-center justify-center h-full min-h-[300px]">
+                                <div class="w-20 h-20 bg-background-200 rounded-full flex items-center justify-center mb-6">
+                                    <i class="ri-discuss-line text-4xl text-foreground-500"></i>
+                                </div>
+                                <h4 class="font-heading font-bold text-2xl text-foreground-900 mb-3">No comments yet</h4>
+                                <p class="font-body text-foreground-700 text-lg max-w-sm">Be the first to share how Dr. Jose Rizal has inspired your patriotism!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= SECTION: Resources ================= -->
+            <section id="resources" class="page-section bg-background-50 pb-24">
+                <div class="relative w-full h-[400px] md:h-[500px] flex flex-col items-center justify-center overflow-hidden bg-secondary-900 border-b border-primary-800">
+                    <div class="absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center mix-blend-screen grayscale sepia-[0.5]"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-secondary-950 via-secondary-900/80 to-transparent opacity-90"></div>
+                    
+                    <div class="relative z-10 text-center px-4 pt-16">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-accent-900/40 text-accent-300 border border-accent-600/50 text-xs font-label font-bold tracking-wider uppercase mb-4 backdrop-blur-sm">LEARN MORE</span>
+                        <h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-background-50 mb-4 drop-shadow-md">Resources</h2>
+                        <p class="font-body text-lg md:text-xl text-background-200 max-w-2xl mx-auto italic">External sources for deeper study and exploration.</p>
+                    </div>
+                </div>
+
+                <div class="max-w-5xl mx-auto px-4 md:px-8 py-12 md:py-16">
+                    <div class="text-center mb-12">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-primary-100 border border-primary-200 text-primary-800 text-xs font-label font-bold tracking-wider uppercase mb-4 shadow-sm">RECOMMENDED READING</span>
+                        <h2 class="font-heading text-3xl md:text-4xl font-bold text-foreground-950 mb-4">Additional Resources for Study</h2>
+                        <div class="w-16 h-1 bg-primary-600 mx-auto rounded-full"></div>
+                    </div>
+                    
+                    <div class="flex flex-col gap-4">
+                        <a href="https://www.britannica.com/biography/Jose-Rizal" target="_blank" class="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 p-6 md:p-8 bg-white border border-background-200 rounded-2xl hover:shadow-md hover:border-primary-300 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-accent-50 border border-accent-200 flex items-center justify-center shrink-0 group-hover:bg-accent-100 transition-colors">
+                                <i class="ri-external-link-line text-xl text-accent-600"></i>
+                            </div>
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-primary-50 text-primary-800 text-xs font-label font-bold rounded-full mb-3 border border-primary-100">Encyclopedia</span>
+                                <h3 class="font-heading text-xl md:text-2xl font-bold text-foreground-950 mb-2 group-hover:text-primary-700 transition-colors">Jose Rizal — Britannica Biography</h3>
+                                <p class="font-body text-foreground-700 text-base md:text-lg leading-relaxed">Comprehensive encyclopedia entry on the life, works, and historical significance of Dr. Jose Rizal.</p>
+                            </div>
+                        </a>
+
+                        <a href="https://www.britannica.com/topic/Propaganda-Movement" target="_blank" class="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 p-6 md:p-8 bg-white border border-background-200 rounded-2xl hover:shadow-md hover:border-primary-300 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-accent-50 border border-accent-200 flex items-center justify-center shrink-0 group-hover:bg-accent-100 transition-colors">
+                                <i class="ri-external-link-line text-xl text-accent-600"></i>
+                            </div>
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-primary-50 text-primary-800 text-xs font-label font-bold rounded-full mb-3 border border-primary-100">Encyclopedia</span>
+                                <h3 class="font-heading text-xl md:text-2xl font-bold text-foreground-950 mb-2 group-hover:text-primary-700 transition-colors">Propaganda Movement — Britannica</h3>
+                                <p class="font-body text-foreground-700 text-base md:text-lg leading-relaxed">Britannica Editors<br>In-depth article on the reform movement in which Rizal was a leading figure.</p>
+                            </div>
+                        </a>
+
+                        <a href="https://www.officialgazette.gov.ph/1956/06/12/republic-act-no-1425/" target="_blank" class="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 p-6 md:p-8 bg-white border border-background-200 rounded-2xl hover:shadow-md hover:border-primary-300 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-accent-50 border border-accent-200 flex items-center justify-center shrink-0 group-hover:bg-accent-100 transition-colors">
+                                <i class="ri-external-link-line text-xl text-accent-600"></i>
+                            </div>
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-primary-50 text-primary-800 text-xs font-label font-bold rounded-full mb-3 border border-primary-100">Government Document</span>
+                                <h3 class="font-heading text-xl md:text-2xl font-bold text-foreground-950 mb-2 group-hover:text-primary-700 transition-colors">Rizal Law (Republic Act No. 1425)</h3>
+                                <p class="font-body text-foreground-700 text-base md:text-lg leading-relaxed">The official text of RA 1425, mandating the study of Rizal's life and works in Philippine schools.</p>
+                            </div>
+                        </a>
+
+                        <a href="https://nhcp.gov.ph/" target="_blank" class="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 p-6 md:p-8 bg-white border border-background-200 rounded-2xl hover:shadow-md hover:border-primary-300 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-accent-50 border border-accent-200 flex items-center justify-center shrink-0 group-hover:bg-accent-100 transition-colors">
+                                <i class="ri-external-link-line text-xl text-accent-600"></i>
+                            </div>
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-primary-50 text-primary-800 text-xs font-label font-bold rounded-full mb-3 border border-primary-100">Government Resource</span>
+                                <h3 class="font-heading text-xl md:text-2xl font-bold text-foreground-950 mb-2 group-hover:text-primary-700 transition-colors">Jose Rizal — National Historical Commission</h3>
+                                <p class="font-body text-foreground-700 text-base md:text-lg leading-relaxed">Official government resource on Rizal's legacy and continuing relevance to the nation.</p>
+                            </div>
+                        </a>
+
+                        <a href="https://www.loc.gov/" target="_blank" class="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 p-6 md:p-8 bg-white border border-background-200 rounded-2xl hover:shadow-md hover:border-primary-300 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-accent-50 border border-accent-200 flex items-center justify-center shrink-0 group-hover:bg-accent-100 transition-colors">
+                                <i class="ri-external-link-line text-xl text-accent-600"></i>
+                            </div>
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-primary-50 text-primary-800 text-xs font-label font-bold rounded-full mb-3 border border-primary-100">Archive</span>
+                                <h3 class="font-heading text-xl md:text-2xl font-bold text-foreground-950 mb-2 group-hover:text-primary-700 transition-colors">Jose Rizal — Library of Congress</h3>
+                                <p class="font-body text-foreground-700 text-base md:text-lg leading-relaxed">Digital collections and resources related to Philippine history and Rizal from the U.S. Library of Congress.</p>
+                            </div>
+                        </a>
+
+                        <a href="https://web.nlp.gov.ph/" target="_blank" class="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 p-6 md:p-8 bg-white border border-background-200 rounded-2xl hover:shadow-md hover:border-primary-300 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-accent-50 border border-accent-200 flex items-center justify-center shrink-0 group-hover:bg-accent-100 transition-colors">
+                                <i class="ri-external-link-line text-xl text-accent-600"></i>
+                            </div>
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-primary-50 text-primary-800 text-xs font-label font-bold rounded-full mb-3 border border-primary-100">Archive</span>
+                                <h3 class="font-heading text-xl md:text-2xl font-bold text-foreground-950 mb-2 group-hover:text-primary-700 transition-colors">Jose Rizal — National Library of the Philippines</h3>
+                                <p class="font-body text-foreground-700 text-base md:text-lg leading-relaxed">Philippine national library resources on Rizal and Philippine literary heritage.</p>
+                            </div>
+                        </a>
+
+                        <a href="https://www.joserizal.com/legacy/rizal-reforms-and-resistance/" target="_blank" class="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 p-6 md:p-8 bg-white border border-background-200 rounded-2xl hover:shadow-md hover:border-primary-300 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-accent-50 border border-accent-200 flex items-center justify-center shrink-0 group-hover:bg-accent-100 transition-colors">
+                                <i class="ri-external-link-line text-xl text-accent-600"></i>
+                            </div>
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-primary-50 text-primary-800 text-xs font-label font-bold rounded-full mb-3 border border-primary-100">Website</span>
+                                <h3 class="font-heading text-xl md:text-2xl font-bold text-foreground-950 mb-2 group-hover:text-primary-700 transition-colors">Rizal's Reform and Resistance</h3>
+                                <p class="font-body text-foreground-700 text-base md:text-lg leading-relaxed">Dedicated website exploring Rizal's reform efforts and resistance to colonial rule.</p>
+                            </div>
+                        </a>
+
+                        <a href="https://www.joserizal.com/legacy/why-rizal-still-matters/" target="_blank" class="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 p-6 md:p-8 bg-white border border-background-200 rounded-2xl hover:shadow-md hover:border-primary-300 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-accent-50 border border-accent-200 flex items-center justify-center shrink-0 group-hover:bg-accent-100 transition-colors">
+                                <i class="ri-external-link-line text-xl text-accent-600"></i>
+                            </div>
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-primary-50 text-primary-800 text-xs font-label font-bold rounded-full mb-3 border border-primary-100">Website</span>
+                                <h3 class="font-heading text-xl md:text-2xl font-bold text-foreground-950 mb-2 group-hover:text-primary-700 transition-colors">Why Rizal Still Matters</h3>
+                                <p class="font-body text-foreground-700 text-base md:text-lg leading-relaxed">Analysis of Rizal's enduring significance in contemporary Philippine society.</p>
+                            </div>
+                        </a>
+
+                        <a href="https://mb.com.ph/2024/12/30/jose-rizal-s-continuing-relevance-guiding-light-to-filipino-nation" target="_blank" class="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 p-6 md:p-8 bg-white border border-background-200 rounded-2xl hover:shadow-md hover:border-primary-300 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-accent-50 border border-accent-200 flex items-center justify-center shrink-0 group-hover:bg-accent-100 transition-colors">
+                                <i class="ri-external-link-line text-xl text-accent-600"></i>
+                            </div>
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-primary-50 text-primary-800 text-xs font-label font-bold rounded-full mb-3 border border-primary-100">News Article</span>
+                                <h3 class="font-heading text-xl md:text-2xl font-bold text-foreground-950 mb-2 group-hover:text-primary-700 transition-colors">Jose Rizal's Continuing Relevance</h3>
+                                <p class="font-body text-foreground-700 text-base md:text-lg leading-relaxed">News article from Manila Bulletin on Rizal as a guiding light for the Filipino nation.</p>
+                            </div>
+                        </a>
+
+                        <a href="https://opinion.inquirer.net/181324/rizals-advocacy-for-education-lessons-from-the-edsa-revolution" target="_blank" class="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 p-6 md:p-8 bg-white border border-background-200 rounded-2xl hover:shadow-md hover:border-primary-300 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-accent-50 border border-accent-200 flex items-center justify-center shrink-0 group-hover:bg-accent-100 transition-colors">
+                                <i class="ri-external-link-line text-xl text-accent-600"></i>
+                            </div>
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-primary-50 text-primary-800 text-xs font-label font-bold rounded-full mb-3 border border-primary-100">Opinion</span>
+                                <h3 class="font-heading text-xl md:text-2xl font-bold text-foreground-950 mb-2 group-hover:text-primary-700 transition-colors">Rizal's Advocacy for Education: Lessons from the EDSA Revolution</h3>
+                                <p class="font-body text-foreground-700 text-base md:text-lg leading-relaxed">Philippine Daily Inquirer opinion piece connecting Rizal's educational philosophy to modern civic movements.</p>
+                            </div>
+                        </a>
+
+                        <a href="https://opinion.inquirer.net/164186/a-rizal-for-our-times" target="_blank" class="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 p-6 md:p-8 bg-white border border-background-200 rounded-2xl hover:shadow-md hover:border-primary-300 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-accent-50 border border-accent-200 flex items-center justify-center shrink-0 group-hover:bg-accent-100 transition-colors">
+                                <i class="ri-external-link-line text-xl text-accent-600"></i>
+                            </div>
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-primary-50 text-primary-800 text-xs font-label font-bold rounded-full mb-3 border border-primary-100">Opinion</span>
+                                <h3 class="font-heading text-xl md:text-2xl font-bold text-foreground-950 mb-2 group-hover:text-primary-700 transition-colors">A Rizal for Our Times</h3>
+                                <p class="font-body text-foreground-700 text-base md:text-lg leading-relaxed">Inquirer opinion on how Rizal's principles apply to contemporary political and social challenges.</p>
+                            </div>
+                        </a>
+
+                        <a href="https://metropost-online.com/remembering-rizal-forgetting-his-message/" target="_blank" class="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 p-6 md:p-8 bg-white border border-background-200 rounded-2xl hover:shadow-md hover:border-primary-300 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-accent-50 border border-accent-200 flex items-center justify-center shrink-0 group-hover:bg-accent-100 transition-colors">
+                                <i class="ri-external-link-line text-xl text-accent-600"></i>
+                            </div>
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-primary-50 text-primary-800 text-xs font-label font-bold rounded-full mb-3 border border-primary-100">Essay</span>
+                                <h3 class="font-heading text-xl md:text-2xl font-bold text-foreground-950 mb-2 group-hover:text-primary-700 transition-colors">Remembering Rizal, Forgetting His Message</h3>
+                                <p class="font-body text-foreground-700 text-base md:text-lg leading-relaxed">Critical essay on the gap between commemorating Rizal and applying his ideals.</p>
+                            </div>
+                        </a>
+
+                        <a href="https://www.bionity.com/en/encyclopedia/Jose_Rizal.html" target="_blank" class="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 p-6 md:p-8 bg-white border border-background-200 rounded-2xl hover:shadow-md hover:border-primary-300 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-accent-50 border border-accent-200 flex items-center justify-center shrink-0 group-hover:bg-accent-100 transition-colors">
+                                <i class="ri-external-link-line text-xl text-accent-600"></i>
+                            </div>
+                            <div>
+                                <span class="inline-block px-3 py-1 bg-primary-50 text-primary-800 text-xs font-label font-bold rounded-full mb-3 border border-primary-100">Encyclopedia</span>
+                                <h3 class="font-heading text-xl md:text-2xl font-bold text-foreground-950 mb-2 group-hover:text-primary-700 transition-colors">Bionity — Jose Rizal Encyclopedia Entry</h3>
+                                <p class="font-body text-foreground-700 text-base md:text-lg leading-relaxed">Scientific and biographical encyclopedia entry covering Rizal's multidisciplinary contributions.</p>
+                            </div>
+                        </a>
+                        
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= SECTION: References ================= -->
+            <section id="references" class="page-section bg-background-50 pb-24">
+                <div class="relative w-full h-[400px] md:h-[500px] flex flex-col items-center justify-center overflow-hidden bg-secondary-900 border-b border-primary-800">
+                    <div class="absolute inset-0 opacity-40 bg-[url('SIL_2012_02_0868.jpg')] bg-cover bg-center mix-blend-screen grayscale sepia-[0.5]"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-secondary-950 via-secondary-900/80 to-transparent opacity-90"></div>
+                    
+                    <div class="relative z-10 text-center px-4 pt-16">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-accent-900/40 text-accent-300 border border-accent-600/50 text-xs font-label font-bold tracking-wider uppercase mb-4 backdrop-blur-sm">ACADEMIC SOURCES</span>
+                        <h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-background-50 mb-4 drop-shadow-md">References</h2>
+                        <p class="font-body text-lg md:text-xl text-background-200 max-w-2xl mx-auto italic">Scholarly sources and citations used throughout this website.</p>
+                    </div>
+                </div>
+
+                <div class="max-w-6xl mx-auto px-4 md:px-8 py-12 md:py-16">
+                    <div class="text-center mb-16">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-primary-100 border border-primary-200 text-primary-800 text-xs font-label font-bold tracking-wider uppercase mb-4 shadow-sm">CITATIONS</span>
+                        <h2 class="font-heading text-3xl md:text-4xl font-bold text-foreground-950 mb-4">Bibliography & Sources</h2>
+                        <div class="w-16 h-1 bg-primary-600 mx-auto rounded-full"></div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                        <div class="bg-background-50 p-8 rounded-2xl shadow-sm border border-background-200">
+                            <h3 class="font-heading text-2xl font-bold text-primary-800 border-b-2 border-primary-200 pb-3 mb-6 flex items-center">
+                                <i class="ri-book-read-fill mr-3 text-primary-600"></i> Academic Journals
+                            </h3>
+                            <ul class="space-y-4 font-body text-foreground-800 text-base break-words leading-relaxed pl-2">
+                                <li class="border-b border-background-200 pb-4"><strong class="text-foreground-950 font-heading text-lg">Abenes, R. (2025).</strong> Traces of critical pedagogy in Jose Rizal's philosophy. <a href="https://lukad.org/wp-content/uploads/2026/02/44-66_-Abenes_Traces-of-Critical-Pedagogy-in-Jose-Rizals-Philosophy-of-Education.pdf" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                                <li class="border-b border-background-200 pb-4"><strong class="text-foreground-950 font-heading text-lg">Camposano, C. C. (2019).</strong> Citizenship and civic education: A critical elaboration. <a href="http://serp-p.pids.gov.ph/publication/public/view?slug=citizenship-and-civic-education-a-critical-elaboration-on-the-pedagogy-of-rizal-s-la-liga-filipina" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                                <li class="border-b border-background-200 pb-4"><strong class="text-foreground-950 font-heading text-lg">Candelaria, J. L. (2026).</strong> Remaking Rizal: Propaganda, agency, and national identity. <a href="https://doi.org/10.13185/2244-1638.5227" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                                <li class="border-b border-background-200 pb-4"><strong class="text-foreground-950 font-heading text-lg">Galang-Danganan, R. (2025).</strong> Quantifying the relationship between Rizal's philosophy and SDGs. <a href="https://doi.org/10.47772/IJRISS.2025.910000448" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                                <li class="border-b border-background-200 pb-4"><strong class="text-foreground-950 font-heading text-lg">Majul, C. A. (1999).</strong> Rizal in the 21st century: The relevance of his ideas. <a href="http://serp-p.pids.gov.ph/publication/public/view?slug=rizal-in-the-21st-century-the-relevance-of-his-ideas-and-texts" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                                <li class="border-b border-background-200 pb-4"><strong class="text-foreground-950 font-heading text-lg">UT Synergy Journal:</strong> Ilustrado Revolutionaries or Accomplices. <a href="https://utsynergyjournal.org/2022/02/06/ilustrado-revolutionaries-or-accomplices-of-the-spanish-empire-the-contestedinfluence-of-filipino-ilustrados-on-philippine-national-independence-1872-1898/" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                                <li class="border-b border-background-200 pb-4"><strong class="text-foreground-950 font-heading text-lg">UTP Publishing:</strong> Academic Studies. <a href="https://utppublishing.com/doi/pdf/10.3138/uram.34.1-2.113" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                                <li><strong class="text-foreground-950 font-heading text-lg">SciMatic:</strong> Scientific Manuscripts. <a href="https://scimatic.org/show_manuscript/6191" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="flex flex-col gap-8">
+                            <div class="bg-background-50 p-8 rounded-2xl shadow-sm border border-background-200">
+                                <h3 class="font-heading text-2xl font-bold text-primary-800 border-b-2 border-primary-200 pb-3 mb-6 flex items-center">
+                                    <i class="ri-article-fill mr-3 text-primary-600"></i> Editorials
+                                </h3>
+                                <ul class="space-y-4 font-body text-foreground-800 text-base break-words leading-relaxed pl-2">
+                                    <li class="border-b border-background-200 pb-4"><strong class="text-foreground-950 font-heading text-lg">Inquirer Opinion:</strong> Rizal's advocacy for education. <a href="https://opinion.inquirer.net/181324/rizals-advocacy-for-education-lessons-from-the-edsa-revolution" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                                    <li class="border-b border-background-200 pb-4"><strong class="text-foreground-950 font-heading text-lg">Inquirer Opinion:</strong> A Rizal for our times. <a href="https://opinion.inquirer.net/164186/a-rizal-for-our-times" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                                    <li class="border-b border-background-200 pb-4"><strong class="text-foreground-950 font-heading text-lg">Manila Bulletin:</strong> Jose Rizal's continuing relevance. <a href="https://mb.com.ph/2024/12/30/jose-rizal-s-continuing-relevance-guiding-light-to-filipino-nation" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                                    <li><strong class="text-foreground-950 font-heading text-lg">MetroPost:</strong> Remembering Rizal, Forgetting his message. <a href="https://metropost-online.com/remembering-rizal-forgetting-his-message/" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="bg-background-50 p-8 rounded-2xl shadow-sm border border-background-200 flex-grow">
+                                <h3 class="font-heading text-2xl font-bold text-primary-800 border-b-2 border-primary-200 pb-3 mb-6 flex items-center">
+                                    <i class="ri-global-fill mr-3 text-primary-600"></i> Encyclopedias
+                                </h3>
+                                <ul class="space-y-4 font-body text-foreground-800 text-base break-words leading-relaxed pl-2">
+                                    <li class="border-b border-background-200 pb-4"><strong class="text-foreground-950 font-heading text-lg">Britannica Editors. (2024).</strong> Propaganda Movement. <a href="https://www.britannica.com/topic/Propaganda-Movement" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                                    <li class="border-b border-background-200 pb-4"><strong class="text-foreground-950 font-heading text-lg">Bionity Encyclopedia:</strong> Jose Rizal Overview. <a href="https://www.bionity.com/en/encyclopedia/Jose_Rizal.html" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                                    <li class="border-b border-background-200 pb-4"><strong class="text-foreground-950 font-heading text-lg">JoseRizal.com:</strong> Reforms and Resistance. <a href="https://www.joserizal.com/legacy/rizal-reforms-and-resistance/" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                                    <li><strong class="text-foreground-950 font-heading text-lg">JoseRizal.com:</strong> Why Rizal Still Matters. <a href="https://www.joserizal.com/legacy/why-rizal-still-matters/" target="_blank" class="text-primary-700 hover:text-primary-500 hover:underline font-bold ml-1 inline-flex items-center"><i class="ri-link text-sm mr-1"></i>Link</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ================= FULL DETAILED FOOTER (RESTORED) ================= -->
+        <footer class="bg-secondary-900 text-background-50 border-t-4 border-primary-700">
+            <div class="w-full px-4 md:px-8 py-12 md:py-16">
+                <div class="max-w-7xl mx-auto">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-10">
+                        <div class="lg:col-span-1">
+                            <a class="flex items-center gap-3 mb-4 cursor-pointer" href="#" onclick="navigate('home')">
+                                <div class="w-9 h-9 flex items-center justify-center rounded-full bg-primary-600 border border-primary-500/50">
+                                    <i class="ri-shield-star-line text-background-50 text-lg"></i>
+                                </div>
+                                <span class="font-heading text-lg font-bold text-background-50">Dr. Jose Rizal</span>
+                            </a>
+                            <p class="text-sm text-background-200 leading-relaxed font-body">National Hero of the Philippines. Polymath, writer, reformist, and martyr whose ideals continue to inspire generations.</p>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-label font-bold text-sm uppercase tracking-wider text-accent-400 mb-4 whitespace-nowrap">Explore</h4>
+                            <ul class="space-y-2.5">
+                                <li><button onclick="navigate('footsteps')" class="text-sm text-background-200 hover:text-accent-300 transition-colors cursor-pointer text-left font-body">Footsteps</button></li>
+                                <li><button onclick="navigate('ideals')" class="text-sm text-background-200 hover:text-accent-300 transition-colors cursor-pointer text-left font-body">Ideals</button></li>
+                                <li><button onclick="navigate('relevance')" class="text-sm text-background-200 hover:text-accent-300 transition-colors cursor-pointer text-left font-body">Relevance</button></li>
+                                <li><button onclick="navigate('impact')" class="text-sm text-background-200 hover:text-accent-300 transition-colors cursor-pointer text-left font-body">Legacy</button></li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-label font-bold text-sm uppercase tracking-wider text-accent-400 mb-4 whitespace-nowrap">Learn More</h4>
+                            <ul class="space-y-2.5">
+                                <li><button onclick="navigate('writings')" class="text-sm text-background-200 hover:text-accent-300 transition-colors cursor-pointer text-left font-body">Writings</button></li>
+                                <li><button onclick="navigate('interact')" class="text-sm text-background-200 hover:text-accent-300 transition-colors cursor-pointer text-left font-body">Interact & Quotes</button></li>
+                                <li><button onclick="navigate('quiz')" class="text-sm text-background-200 hover:text-accent-300 transition-colors cursor-pointer text-left font-body">Quiz</button></li>
+                                <li><button onclick="navigate('resources')" class="text-sm text-background-200 hover:text-accent-300 transition-colors cursor-pointer text-left font-body">Resources & References</button></li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h4 class="font-label font-bold text-sm uppercase tracking-wider text-accent-400 mb-4 whitespace-nowrap">Words to Live By</h4>
+                            <blockquote class="text-sm text-background-200 italic leading-relaxed font-body border-l-2 border-primary-600 pl-4 bg-secondary-800/30 py-2 pr-2 rounded-r-md">"I die without seeing the dawn brighten over my native land. You, who have it to see, welcome it — and forget not those who have fallen during the night."</blockquote>
+                            <p class="text-xs text-background-400 mt-2 font-label">— Noli Me Tangere (adapted)</p>
+                        </div>
+                    </div>
+                    <div class="mt-10 md:mt-14 pt-6 border-t border-secondary-700 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <p class="text-xs text-background-400 font-label">© 2026 Dr. Jose Rizal Educational Resource. All rights reserved.</p>
+                        <p class="text-xs text-background-400 font-label">Built with reverence for the Father of the Philippines</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- ================= CHATBOT MODAL INTERFACE ================= -->
+        <div id="chatbot-modal" class="fixed inset-0 bg-background-950/70 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+            <div class="bg-background-50 border-2 border-primary-700 w-full max-w-2xl rounded-2xl shadow-2xl flex flex-col h-[600px] max-h-[90vh] overflow-hidden">
+                <!-- Chat Header -->
+                <div class="bg-primary-900 text-white p-4 flex items-center justify-between border-b border-primary-700">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-accent-500/20 border border-accent-400 flex items-center justify-center text-accent-300 font-heading font-bold text-lg">
+                            JR
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-xl font-bold text-white leading-tight">Dr. José Rizal AI</h3>
+                            <p class="text-xs font-label text-accent-200">Simulated Historical Personality</p>
+                        </div>
+                    </div>
+                    <button onclick="closeChatbot()" class="w-8 h-8 rounded-full hover:bg-white/20 text-white flex items-center justify-center transition-colors cursor-pointer">
+                        <i class="ri-close-line text-xl"></i>
+                    </button>
+                </div>
+
+                <!-- Chat Body (Messages) -->
+                <div id="chat-messages" class="flex-grow p-4 md:p-6 overflow-y-auto space-y-4 font-body bg-background-100/50">
+                    <!-- Rizal Welcome Message -->
+                    <div class="flex items-start gap-3">
+                        <div class="w-8 h-8 rounded-full bg-primary-700 text-white flex items-center justify-center text-xs font-bold shrink-0 font-heading">JR</div>
+                        <div class="bg-background-50 border border-background-200 rounded-2xl rounded-tl-none p-4 max-w-[80%] shadow-sm text-foreground-900 text-base leading-relaxed">
+                            Greetings, my friend! I am Jose Rizal. What questions do you have regarding my works, travels, or my vision for the Filipino people?
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Prompts Chips -->
+                <div class="px-4 py-2 bg-background-100 border-t border-background-200 overflow-x-auto flex gap-2 no-scrollbar">
+                    <button onclick="sendQuickPrompt('Why did you write Noli Me Tangere?')" class="px-3 py-1 bg-background-50 border border-primary-300 text-primary-800 text-xs font-label font-bold rounded-full whitespace-nowrap hover:bg-primary-50 transition-colors cursor-pointer">Why write Noli Me Tangere?</button>
+                    <button onclick="sendQuickPrompt('What is your advice to the youth today?')" class="px-3 py-1 bg-background-50 border border-primary-300 text-primary-800 text-xs font-label font-bold rounded-full whitespace-nowrap hover:bg-primary-50 transition-colors cursor-pointer">Message to the Youth</button>
+                    <button onclick="sendQuickPrompt('Tell me about your exile in Dapitan.')" class="px-3 py-1 bg-background-50 border border-primary-300 text-primary-800 text-xs font-label font-bold rounded-full whitespace-nowrap hover:bg-primary-50 transition-colors cursor-pointer">Exile in Dapitan</button>
+                </div>
+
+                <!-- Chat Input Bar -->
+                <div class="p-4 bg-background-50 border-t border-background-200">
+                    <form onsubmit="handleChatSubmit(event)" class="flex gap-2">
+                        <input type="text" id="chat-input" placeholder="Ask Dr. Jose Rizal a question..." class="flex-grow px-4 py-2.5 border border-background-300 rounded-xl focus:outline-none focus:border-primary-600 bg-background-100 text-foreground-950 font-body text-base" required autocomplete="off">
+                        <button type="submit" class="px-5 py-2.5 bg-primary-700 hover:bg-primary-800 text-white font-label font-bold rounded-xl transition-colors shadow-sm flex items-center gap-1 cursor-pointer">
+                            <span>Send</span>
+                            <i class="ri-send-plane-fill"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // 1. Mobile Menu & Navigation Logic
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuBtn = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('mobile-menu-icon');
+
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener('click', function() {
+                    const isExpanded = menuBtn.getAttribute('aria-expanded') === 'true';
+                    menuBtn.setAttribute('aria-expanded', !isExpanded);
+                    
+                    if (!isExpanded) {
+                        mobileMenu.classList.remove('max-h-0');
+                        mobileMenu.classList.add('max-h-[70vh]');
+                        menuIcon.classList.remove('ri-menu-line');
+                        menuIcon.classList.add('ri-close-line');
+                    } else {
+                        mobileMenu.classList.remove('max-h-[70vh]');
+                        mobileMenu.classList.add('max-h-0');
+                        menuIcon.classList.remove('ri-close-line');
+                        menuIcon.classList.add('ri-menu-line');
+                    }
+                });
+            }
+
+            renderFootsteps();
+            selectLocation('calamba');
+            updateNav();
+        });
+
+        function navigate(sectionId) {
+            window.scrollTo({ top: 0, behavior: 'auto' });
+            document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+            
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('active-link');
+                if(btn.dataset.target === sectionId) btn.classList.add('active-link');
+            });
+            updateNav();
+        }
+
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('mobile-menu-icon');
+            const menuBtn = document.getElementById('mobile-menu-button');
+            
+            mobileMenu.classList.replace('max-h-[70vh]', 'max-h-0');
+            menuIcon.classList.replace('ri-close-line', 'ri-menu-line');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }
+
+        function updateNav() {
+            const nav = document.getElementById('main-nav');
+            const logoText = document.getElementById('logo-text');
+            const navLinks = document.querySelectorAll('.nav-btn');
+            const menuBtn = document.getElementById('mobile-menu-button');
+            const isScrolled = window.scrollY > 20;
+
+            if (isScrolled) {
+                nav.className = "fixed top-0 left-0 w-full z-50 transition-colors duration-300 bg-background-50/95 backdrop-blur-md shadow-sm border-b border-background-200/60";
+                logoText.className = "font-heading text-lg md:text-xl font-bold transition-colors whitespace-nowrap text-foreground-900 group-hover:text-primary-700";
+                menuBtn.className = "lg:hidden w-10 h-10 flex items-center justify-center rounded-md transition-colors cursor-pointer text-foreground-900 hover:bg-background-200";
+                
+                navLinks.forEach(btn => {
+                    if(btn.classList.contains('active-link')) {
+                        btn.className = "nav-btn active-link px-3 py-2 text-sm font-label font-bold rounded-md transition-colors bg-primary-100 text-primary-800 shadow-sm border border-primary-200";
+                    } else {
+                        btn.className = "nav-btn px-3 py-2 text-sm font-label font-bold rounded-md transition-colors text-foreground-700 hover:text-primary-700 hover:bg-background-200";
+                    }
+                });
+            } else {
+                nav.className = "fixed top-0 left-0 w-full z-50 transition-colors duration-300 bg-transparent border-b border-transparent";
+                logoText.className = "font-heading text-lg md:text-xl font-bold transition-colors whitespace-nowrap text-white drop-shadow-md";
+                menuBtn.className = "lg:hidden w-10 h-10 flex items-center justify-center rounded-md transition-colors cursor-pointer text-white hover:bg-white/20";
+                
+                navLinks.forEach(btn => {
+                    if(btn.classList.contains('active-link')) {
+                        btn.className = "nav-btn active-link px-3 py-2 text-sm font-label font-bold rounded-md transition-colors bg-white/20 text-white shadow-sm border border-white/30 backdrop-blur-sm";
+                    } else {
+                        btn.className = "nav-btn px-3 py-2 text-sm font-label font-bold rounded-md transition-colors text-white/90 hover:text-white hover:bg-white/20 drop-shadow-sm";
+                    }
+                });
+            }
+        }
+        window.addEventListener('scroll', updateNav);
+
+        // 2. Interactive Locations Logic
+        const footstepLocations = [
+            { id: 'calamba', region: 'asia', title: 'Calamba, Laguna', country: 'Philippines', year: '1861', desc: 'Birthplace of Dr. Jose Rizal on June 19, 1861.', why: 'Born into a wealthy family of mixed Chinese, Japanese, and Filipino descent. His birthplace is now the Rizal Shrine, a national museum preserving his childhood home.', query: 'Rizal Shrine, Calamba, Laguna, Philippines' },
+            { id: 'binan', region: 'asia', title: 'Binan, Laguna', country: 'Philippines', year: '1870', desc: 'Rizal attended school under Maestro Justiniano Aquino Cruz.', why: 'This early education formed his academic foundation, where he excelled in Latin and Spanish despite facing challenges with his peers.', query: 'Binan, Laguna, Philippines' },
+            { id: 'manila-ateneo', region: 'asia', title: 'Manila (Ateneo Municipal)', country: 'Philippines', year: '1872', desc: 'Studied at Ateneo Municipal de Manila under the Jesuits.', why: 'Here he honed his skills in poetry, writing, and sculpture. He earned his Bachelor of Arts degree with highest honors.', query: 'Ateneo de Manila University' },
+            { id: 'manila-ust', region: 'asia', title: 'Manila (UST)', country: 'Philippines', year: '1877', desc: 'Studied Medicine and Philosophy at the University of Santo Tomas.', why: 'He shifted to medicine specifically to cure his mother\'s failing eyesight, exposing him to the discrimination of Dominican friars.', query: 'University of Santo Tomas, Manila' },
+            { id: 'madrid', region: 'europe', title: 'Madrid', country: 'Spain', year: '1882', desc: 'Studied medicine and philosophy at Universidad Central de Madrid.', why: 'Rizal became a prominent figure in the Propaganda Movement here, mingling with fellow ilustrados and pushing for Philippine reforms.', query: 'Universidad Central de Madrid, Spain' },
+            { id: 'paris', region: 'europe', title: 'Paris', country: 'France', year: '1883', desc: 'Studied and worked in Paris as a student and writer.', why: 'He apprenticed under the renowned ophthalmologist Dr. Louis de Wecker to perfect his skills in eye surgery.', query: 'Paris, France' },
+            { id: 'heidelberg', region: 'europe', title: 'Heidelberg', country: 'Germany', year: '1886', desc: 'Studied ophthalmology at the University of Heidelberg.', why: 'He completed his eye specialization here and wrote the beautiful poem "A las flores de Heidelberg" while missing his homeland.', query: 'Heidelberg University, Germany' },
+            { id: 'berlin', region: 'europe', title: 'Berlin', country: 'Germany', year: '1886', desc: 'Finished writing Noli Me Tangere in Berlin.', why: 'Despite suffering from poverty and illness, he published his seminal novel here, marking a turning point in Philippine history.', query: 'Berlin, Germany' },
+            { id: 'leitmeritz', region: 'europe', title: 'Leitmeritz (Litomerice)', country: 'Czech Republic', year: '1887', desc: 'Visited his friend Dr. Ferdinand Blumentritt.', why: 'Solidified his lifelong friendship with Blumentritt, an Austrian scholar who became one of his greatest confidants and supporters.', query: 'Litomerice, Czech Republic' },
+            { id: 'ghent', region: 'europe', title: 'Ghent', country: 'Belgium', year: '1891', desc: 'Published El Filibusterismo in Ghent.', why: 'He moved here because the cost of printing was cheaper. With the financial help of Valentin Ventura, his second novel was finally published.', query: 'Ghent, Belgium' },
+            { id: 'hong-kong', region: 'asia', title: 'Hong Kong', country: 'China', year: '1891', desc: 'Practiced ophthalmology and lived with family.', why: 'He ran a successful clinic here and briefly experienced a peaceful family life before deciding to return to the Philippines to face his destiny.', query: 'Hong Kong' },
+            { id: 'dapitan', region: 'asia', title: 'Dapitan, Zamboanga del Norte', country: 'Philippines', year: '1892', desc: 'Exiled to Dapitan for four years.', why: 'He spent his exile productively by building a school, a hospital, a water system, and discovering new animal species.', query: 'Dapitan, Zamboanga del Norte' },
+            { id: 'bagumbayan', region: 'asia', title: 'Bagumbayan, Manila', country: 'Philippines', year: '1896', desc: 'Executed by firing squad on December 30, 1896.', why: 'His martyrdom ignited the Philippine Revolution against Spain. The site is now Rizal Park, the most deeply revered monument in the country.', query: 'Rizal Monument, Rizal Park, Manila' }
+        ];
+
+        let currentRegion = 'all';
+        let activeLocationId = 'calamba';
+
+        function renderFootsteps() {
+            const grid = document.getElementById('locations-grid');
+            if(!grid) return;
+            grid.innerHTML = '';
+            
+            const filtered = footstepLocations.filter(loc => currentRegion === 'all' || loc.region === currentRegion);
+            
+            filtered.forEach(loc => {
+                const isActive = loc.id === activeLocationId;
+                const bgClass = isActive ? 'bg-primary-50 border-primary-300 shadow-md' : 'bg-background-50 border-background-200 hover:border-primary-200 shadow-sm hover:shadow-md';
+                const iconBgClass = isActive ? 'bg-primary-700 text-white shadow-sm border border-primary-600' : 'bg-accent-100 text-accent-700 border border-accent-200';
+                
+                const card = document.createElement('div');
+                card.className = `p-6 rounded-2xl border transition-all duration-300 cursor-pointer ${bgClass}`;
+                card.onclick = () => selectLocation(loc.id);
+                
+                card.innerHTML = `
+                    <div class="flex items-start gap-4 mb-4">
+                        <div class="w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 ${iconBgClass}">
+                            <i class="ri-map-pin-2-fill text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-heading font-bold text-xl text-foreground-950 leading-tight mb-1">${loc.title}</h4>
+                            <p class="font-label text-xs text-foreground-600 font-bold uppercase tracking-wide">${loc.country} • ${loc.year}</p>
+                        </div>
+                    </div>
+                    <p class="font-body text-base text-foreground-800 leading-relaxed">${loc.desc}</p>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function selectLocation(id) {
+            activeLocationId = id;
+            renderFootsteps();
+            
+            const loc = footstepLocations.find(l => l.id === id);
+            if(!loc) return;
+            
+            document.getElementById('detail-title').innerText = loc.title;
+            document.getElementById('detail-subtitle').innerText = `${loc.country} • ${loc.year}`;
+            document.getElementById('detail-desc').innerText = loc.desc;
+            document.getElementById('detail-why').innerText = loc.why;
+            document.getElementById('detail-year').innerText = loc.year;
+            document.getElementById('detail-country').innerText = loc.country;
+            
+            const iframe = document.getElementById('google-map-iframe');
+            if(iframe) iframe.src = `https://maps.google.com/maps?q=${encodeURIComponent(loc.query)}&t=&z=14&ie=UTF8&iwloc=&output=embed`;
+        }
+
+        function filterLocations(region) {
+            currentRegion = region;
+            
+            ['all', 'asia', 'europe'].forEach(r => {
+                const btn = document.getElementById(`btn-filter-${r}`);
+                if(r === region) {
+                    btn.className = "px-6 py-2 rounded-full font-label font-bold text-sm transition-all bg-primary-700 text-white shadow-md border border-primary-600";
+                } else {
+                    btn.className = "px-6 py-2 rounded-full font-label font-bold text-sm transition-all bg-background-100 text-foreground-700 hover:bg-background-200 border border-background-200";
+                }
+            });
+            
+            renderFootsteps();
+        }
+
+        // 3. Interactive Quiz Logic (w/ History Tracking)
+        const allQuestions = [
+            { q: "When was Jose Rizal born?", options: ["June 19, 1861", "July 19, 1861", "June 12, 1898", "December 30, 1896"], answer: "June 19, 1861" },
+            { q: "What is Rizal's most famous novel published in 1887?", options: ["Noli Me Tangere", "El Filibusterismo", "Mi Ultimo Adios", "Makamisa"], answer: "Noli Me Tangere" },
+            { q: "Where was Rizal exiled in 1892?", options: ["Dapitan", "Guam", "Madrid", "Hong Kong"], answer: "Dapitan" },
+            { q: "What organization did Rizal found upon his return to the Philippines in 1892?", options: ["La Liga Filipina", "Katipunan", "La Solidaridad", "Propaganda Movement"], answer: "La Liga Filipina" },
+            { q: "Which of Rizal's works was dedicated to the three martyred priests (Gomburza)?", options: ["El Filibusterismo", "Noli Me Tangere", "To the Filipino Youth", "Junto Al Pasig"], answer: "El Filibusterismo" },
+            { q: "Where did Rizal finish his medical course?", options: ["Universidad Central de Madrid", "University of Santo Tomas", "University of Paris", "Heidelberg University"], answer: "Universidad Central de Madrid" },
+            { q: "What was the name of the law mandating the study of Rizal's life and works?", options: ["Republic Act 1425", "Republic Act 1898", "Batas Pambansa 1425", "Rizal Decree of 1956"], answer: "Republic Act 1425" },
+            { q: "What was the pen name Rizal used when writing for La Solidaridad?", options: ["Laong Laan", "Plaridel", "Diego Laura", "Taga-Ilog"], answer: "Laong Laan" },
+            { q: "Which animal species was named after Rizal following his discoveries in Dapitan?", options: ["Draco rizali (Flying Dragon)", "Pithecophaga jefferyi (Eagle)", "Tarsius syrichta (Tarsier)", "Crocodylus mindorensis (Crocodile)"], answer: "Draco rizali (Flying Dragon)" },
+            { q: "What eye condition did Rizal's mother suffer from, prompting him to study ophthalmology?", options: ["Cataracts", "Glaucoma", "Macular Degeneration", "Astigmatism"], answer: "Cataracts" },
+            { q: "In what language did Rizal write his final poem, often referred to as 'Mi Último Adiós'?", options: ["Spanish", "Tagalog", "English", "Latin"], answer: "Spanish" },
+            { q: "Who was the governor-general that ordered Rizal's exile to Dapitan?", options: ["Eulogio Despujol", "Camilo de Polavieja", "Ramon Blanco", "Rafael de Izquierdo"], answer: "Eulogio Despujol" },
+            { q: "At what age did Rizal write his award-winning poem 'To the Filipino Youth'?", options: ["18", "15", "21", "25"], answer: "18" },
+            { q: "What did Rizal meticulously annotate to prove the rich pre-colonial history of the Philippines?", options: ["Sucesos de las Islas Filipinas", "Doctrina Christiana", "Vocabulario de la Lengua Tagala", "Urbana at Felisa"], answer: "Sucesos de las Islas Filipinas" },
+            { q: "Who recited Rizal's final poem in the U.S. House of Representatives in 1902?", options: ["Henry Cooper", "William Howard Taft", "Theodore Roosevelt", "Douglas MacArthur"], answer: "Henry Cooper" }
+        ];
+
+        let quizPool = [];
+        let currentQuestionIndex = 0;
+        let score = 0;
+        let lastAsked = []; 
+
+        function startQuiz() {
+            let copy = [...allQuestions];
+            shuffleArray(copy);
+            
+            copy.sort((a, b) => {
+                const aAsked = lastAsked.includes(a.q) ? 1 : 0;
+                const bAsked = lastAsked.includes(b.q) ? 1 : 0;
+                return aAsked - bAsked;
+            });
+
+            quizPool = copy.slice(0, 10); 
+            lastAsked = quizPool.map(q => q.q); 
+
+            currentQuestionIndex = 0; 
+            score = 0;
+
+            document.getElementById('quiz-start').classList.add('hidden');
+            document.getElementById('quiz-result').classList.add('hidden');
+            document.getElementById('quiz-active').classList.remove('hidden');
+            loadQuestion();
+        }
+
+        function loadQuestion() {
+            const qData = quizPool[currentQuestionIndex];
+            document.getElementById('quiz-progress').innerText = `Question ${currentQuestionIndex + 1} of ${quizPool.length}`;
+            document.getElementById('quiz-score').innerText = `Score: ${score}`;
+            document.getElementById('quiz-question').innerText = qData.q;
+            document.getElementById('quiz-next-btn').classList.add('hidden');
+
+            const optionsContainer = document.getElementById('quiz-options');
+            optionsContainer.innerHTML = '';
+            
+            let shuffledOptions = [...qData.options];
+            shuffleArray(shuffledOptions);
+
+            shuffledOptions.forEach(opt => {
+                const btn = document.createElement('button');
+                btn.className = "quiz-opt-btn w-full text-left p-4 rounded-xl border-2 border-background-200 font-body text-xl font-medium text-foreground-800 hover:border-primary-500 hover:bg-background-100 transition-all cursor-pointer bg-background-50";
+                btn.innerText = opt;
+                btn.onclick = () => checkAnswer(btn, opt, qData.answer);
+                optionsContainer.appendChild(btn);
+            });
+        }
+
+        function checkAnswer(selectedBtn, selectedText, correctAnswer) {
+            document.querySelectorAll('.quiz-opt-btn').forEach(btn => {
+                btn.disabled = true;
+                if (btn.innerText === correctAnswer) btn.classList.add('border-green-600', 'bg-green-50', 'text-green-900', 'font-bold');
+                else if (btn === selectedBtn) btn.classList.add('border-red-600', 'bg-red-50', 'text-red-900');
+            });
+            if (selectedText === correctAnswer) score++;
+            document.getElementById('quiz-score').innerText = `Score: ${score}`;
+            document.getElementById('quiz-next-btn').classList.remove('hidden');
+        }
+
+        function nextQuestion() {
+            currentQuestionIndex++;
+            if (currentQuestionIndex < quizPool.length) loadQuestion();
+            else showResult();
+        }
+
+        function showResult() {
+            document.getElementById('quiz-active').classList.add('hidden');
+            document.getElementById('quiz-result').classList.remove('hidden');
+            document.getElementById('result-text').innerText = `You scored ${score} out of ${quizPool.length}!`;
+            
+            const resultIcon = document.getElementById('result-icon');
+            if (score >= 8) {
+                resultIcon.className = "ri-medal-fill text-7xl mb-6 block text-accent-600 drop-shadow-md";
+            } else if (score >= 5) {
+                resultIcon.className = "ri-thumb-up-fill text-7xl mb-6 block text-primary-600 drop-shadow-md";
+            } else {
+                resultIcon.className = "ri-book-open-fill text-7xl mb-6 block text-foreground-500 drop-shadow-sm";
+            }
+        }
+
+        function shuffleArray(array) {
+            for (let i = array.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [array[i], array[j]] = [array[j], array[i]];
+            }
+        }
+
+        // 4. Quote Generator Logic
+        const rizalQuotes = [
+            `"Ang hindi marunong lumingon sa pinanggalingan ay hindi makakarating sa paroroonan."`,
+            `"The youth is the hope of our future."`,
+            `"He who does not love his own language is worse than an animal and smelly fish."`,
+            `"To foretell the destiny of a nation, it is necessary to open the book that tells of her past."`,
+            `"I die without seeing the dawn brighten over my native land... you, who have it to see, welcome it — and forget not those who have fallen during the night."`,
+            `"Ignorance is servitude, because as a man thinks, so he is."`,
+            `"It is a useless life that is not consecrated to a great ideal. It is like a stone wasted on the field without becoming a part of any edifice."`,
+            `"There can be no tyrants where there are no slaves."`,
+            `"Genius has no country! It blossoms everywhere! Genius is like light and air, the patrimony of all."`,
+            `"Without education and liberty, that soil and that sun of mankind, no reform is possible."`
+        ];
+
+        function generateRizalQuote() {
+            const display = document.getElementById('quote-display');
+            display.style.opacity = '0';
+            setTimeout(() => {
+                const randomIndex = Math.floor(Math.random() * rizalQuotes.length);
+                display.innerText = rizalQuotes[randomIndex];
+                display.style.opacity = '1';
+            }, 250);
+        }
+
+        // 5. CHATBOT SIMULATION LOGIC
+        function openChatbot() {
+            document.getElementById('chatbot-modal').classList.remove('hidden');
+        }
+
+        function closeChatbot() {
+            document.getElementById('chatbot-modal').classList.add('hidden');
+        }
+
+        function sendQuickPrompt(promptText) {
+            document.getElementById('chat-input').value = promptText;
+            handleChatSubmit(new Event('submit'));
+        }
+
+        function handleChatSubmit(e) {
+            e.preventDefault();
+            const input = document.getElementById('chat-input');
+            const query = input.value.trim();
+            if (!query) return;
+
+            appendChatMessage('user', query);
+            input.value = '';
+
+            setTimeout(() => {
+                const response = getRizalResponse(query);
+                appendChatMessage('rizal', response);
+            }, 600);
+        }
+
+        function appendChatMessage(sender, text) {
+            const container = document.getElementById('chat-messages');
+            const wrapper = document.createElement('div');
+            
+            if (sender === 'user') {
+                wrapper.className = "flex items-start gap-3 justify-end";
+                wrapper.innerHTML = `
+                    <div class="bg-primary-700 text-white rounded-2xl rounded-tr-none p-4 max-w-[80%] shadow-sm text-base leading-relaxed">
+                        ${text}
+                    </div>
+                    <div class="w-8 h-8 rounded-full bg-background-300 text-foreground-800 flex items-center justify-center text-xs font-bold shrink-0 font-label">You</div>
+                `;
+            } else {
+                wrapper.className = "flex items-start gap-3";
+                wrapper.innerHTML = `
+                    <div class="w-8 h-8 rounded-full bg-primary-700 text-white flex items-center justify-center text-xs font-bold shrink-0 font-heading">JR</div>
+                    <div class="bg-background-50 border border-background-200 rounded-2xl rounded-tl-none p-4 max-w-[80%] shadow-sm text-foreground-900 text-base leading-relaxed">
+                        ${text}
+                    </div>
+                `;
+            }
+
+            container.appendChild(wrapper);
+            container.scrollTop = container.scrollHeight;
+        }
+
+        function getRizalResponse(userText) {
+            const q = userText.toLowerCase();
+
+            if (q.includes('noli') || q.includes('novel') || q.includes('book') || q.includes('fili')) {
+                return "I wrote my novels to expose the social cancer of our society—the corruption of colonial authorities and friars. I wished to wake my countrymen from their slumber so that we might seek dignity and truth.";
+            } else if (q.includes('youth') || q.includes('kabataan') || q.includes('young') || q.includes('advice')) {
+                return "My dear friend, the youth hold the future of our motherland in their hands! Cultivate your intelligence, embrace moral virtue, and never stop learning. Education is the greatest tool for liberation.";
+            } else if (q.includes('dapitan') || q.includes('exile') || q.includes('mindanao')) {
+                return "My time in Dapitan was one of humble service. Though restricted by colonial decree, I built a school for local boys, practiced ophthalmology, constructed a water system, and studied the rich flora and fauna of the region.";
+            } else if (q.includes('revolution') || q.includes('war') || q.includes('fight') || q.includes('independence')) {
+                return "I have always advocated for peaceful institutional reform, freedom of the press, and education over bloodshed. True freedom comes when a nation is enlightened, morally disciplined, and united in purpose.";
+            } else if (q.includes('hello') || q.includes('hi') || q.includes('greetings') || q.includes('good')) {
+                return "Greetings! How may I assist you today in understanding our shared history and aspirations?";
+            } else {
+                return "It is through open dialogue, reason, and education that we strengthen our nation. Always remember: 'To foretell the destiny of a nation, it is necessary to open the book that tells of her past.'";
+            }
+        }
+    </script>
+</body>
+</html>
